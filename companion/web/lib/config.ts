@@ -22,11 +22,10 @@ export const TAGGED_OBJECTS = [
   "toaster",
   "spoon",
   "scissors",
+  "teapot",
+  "bowl",
   "chair",
   "lamp",
-  "fork",
-  "plate",
-  "bowl",
 ] as const;
 
 /** Five words is a comfortable session; the backend accepts up to twelve. */
