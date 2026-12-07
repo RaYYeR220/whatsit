@@ -1,0 +1,6 @@
+{
+  "temperature": 0,
+  "maxOutputTokens": 32,
+  "responseMimeType": "application/json",
+  "thinkingConfig": { "thinkingBudget": 0 }
+}

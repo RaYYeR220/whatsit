@@ -1,0 +1,22 @@
+{
+  "name": "whatsit-eval",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Offline evaluation harness for Whatsit attempt classification and feature checking",
+  "type": "module",
+  "scripts": {
+    "data:extract": "tsx data/extract.ts",
+    "data:build": "tsx data/build.ts",
+    "eval": "tsx run.ts",
+    "eval:pilot": "tsx run.ts --pilot-only",
+    "eval:offline": "tsx run.ts --skip-ai",
+    "eval:dev": "tsx run.ts --dev",
+    "report": "tsx report.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}

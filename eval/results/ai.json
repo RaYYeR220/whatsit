@@ -1,0 +1,6902 @@
+{
+  "classifier": "ai",
+  "description": "Gemini gemini-3.5-flash-lite (fallback gemini-3.5-flash-lite) with the shipped prompts; 3000 ms timeout; on failure falls back to lens_deterministic (naming) / accept (features).",
+  "available": true,
+  "generated_at": "2026-12-07T02:44:45.402Z",
+  "dataset_sha256": {
+    "naming": "4e2778eb900c73ba1fecd1768a8bd5c182a52b8a07dd610973eb88ae95099f9f",
+    "features": "34cce17eebe9d46165132f33dcb1e73da6424081cf2b9b995f6dd8c0286d15fe"
+  },
+  "partial": true,
+  "coverage": {
+    "naming": {
+      "evaluated": 368,
+      "total": 975
+    },
+    "features": {
+      "evaluated": 21,
+      "total": 384
+    }
+  },
+  "naming": {
+    "metrics": {
+      "n": 368,
+      "cue_accuracy": {
+        "k": 315,
+        "n": 368,
+        "value": 0.856,
+        "ci95": [
+          0.8164,
+          0.8882
+        ]
+      },
+      "cue_accuracy_mappd_errors_only": {
+        "k": 227,
+        "n": 279,
+        "value": 0.8136,
+        "ci95": [
+          0.7638,
+          0.8549
+        ]
+      },
+      "accuracy_5class": {
+        "k": 311,
+        "n": 368,
+        "value": 0.8451,
+        "ci95": [
+          0.8046,
+          0.8785
+        ]
+      },
+      "macro_f1_5class": 0.8664,
+      "per_class_5class": {
+        "correct": {
+          "precision": 0.9815,
+          "recall": 1,
+          "f1": 0.9907,
+          "support": 53,
+          "predicted": 54
+        },
+        "semantic": {
+          "precision": 0.9186,
+          "recall": 0.8144,
+          "f1": 0.8634,
+          "support": 97,
+          "predicted": 86
+        },
+        "phonological": {
+          "precision": 0.7667,
+          "recall": 0.7841,
+          "f1": 0.7753,
+          "support": 88,
+          "predicted": 90
+        },
+        "neologism": {
+          "precision": 0.76,
+          "recall": 0.8085,
+          "f1": 0.7835,
+          "support": 94,
+          "predicted": 100
+        },
+        "none": {
+          "precision": 0.8947,
+          "recall": 0.9444,
+          "f1": 0.9189,
+          "support": 36,
+          "predicted": 38
+        }
+      },
+      "confusion_5class": {
+        "rows": [
+          "correct",
+          "semantic",
+          "phonological",
+          "neologism",
+          "none"
+        ],
+        "cols": [
+          "correct",
+          "semantic",
+          "phonological",
+          "neologism",
+          "none"
+        ],
+        "counts": {
+          "correct": {
+            "correct": 53,
+            "semantic": 0,
+            "phonological": 0,
+            "neologism": 0,
+            "none": 0
+          },
+          "semantic": {
+            "correct": 1,
+            "semantic": 79,
+            "phonological": 9,
+            "neologism": 8,
+            "none": 0
+          },
+          "phonological": {
+            "correct": 0,
+            "semantic": 3,
+            "phonological": 69,
+            "neologism": 15,
+            "none": 1
+          },
+          "neologism": {
+            "correct": 0,
+            "semantic": 4,
+            "phonological": 11,
+            "neologism": 76,
+            "none": 3
+          },
+          "none": {
+            "correct": 0,
+            "semantic": 0,
+            "phonological": 1,
+            "neologism": 1,
+            "none": 34
+          }
+        }
+      },
+      "confusion_cue": {
+        "rows": [
+          "confirm",
+          "first_sound",
+          "hear_word",
+          "own_words_hint"
+        ],
+        "cols": [
+          "confirm",
+          "first_sound",
+          "hear_word",
+          "own_words_hint"
+        ],
+        "counts": {
+          "confirm": {
+            "confirm": 53,
+            "first_sound": 0,
+            "hear_word": 0,
+            "own_words_hint": 0
+          },
+          "first_sound": {
+            "confirm": 1,
+            "first_sound": 79,
+            "hear_word": 9,
+            "own_words_hint": 8
+          },
+          "hear_word": {
+            "confirm": 0,
+            "first_sound": 3,
+            "hear_word": 69,
+            "own_words_hint": 16
+          },
+          "own_words_hint": {
+            "confirm": 0,
+            "first_sound": 4,
+            "hear_word": 12,
+            "own_words_hint": 114
+          }
+        }
+      },
+      "false_praise": {
+        "k": 1,
+        "n": 315,
+        "value": 0.0032,
+        "ci95": [
+          0.0006,
+          0.0178
+        ]
+      },
+      "missed_correct": {
+        "k": 0,
+        "n": 53,
+        "value": 0,
+        "ci95": [
+          0,
+          0.0676
+        ]
+      },
+      "by_code": {
+        "S": {
+          "n": 50,
+          "cue_accuracy": {
+            "k": 46,
+            "n": 50,
+            "value": 0.92,
+            "ci95": [
+              0.8116,
+              0.9685
+            ]
+          },
+          "predicted": {
+            "correct": 1,
+            "semantic": 46,
+            "phonological": 0,
+            "neologism": 2,
+            "unrelated": 1,
+            "none": 0
+          }
+        },
+        "M": {
+          "n": 47,
+          "cue_accuracy": {
+            "k": 33,
+            "n": 47,
+            "value": 0.7021,
+            "ci95": [
+              0.5602,
+              0.8135
+            ]
+          },
+          "predicted": {
+            "correct": 0,
+            "semantic": 33,
+            "phonological": 9,
+            "neologism": 0,
+            "unrelated": 5,
+            "none": 0
+          }
+        },
+        "F": {
+          "n": 36,
+          "cue_accuracy": {
+            "k": 25,
+            "n": 36,
+            "value": 0.6944,
+            "ci95": [
+              0.5314,
+              0.82
+            ]
+          },
+          "predicted": {
+            "correct": 0,
+            "semantic": 3,
+            "phonological": 25,
+            "neologism": 1,
+            "unrelated": 7,
+            "none": 0
+          }
+        },
+        "N": {
+          "n": 52,
+          "cue_accuracy": {
+            "k": 44,
+            "n": 52,
+            "value": 0.8462,
+            "ci95": [
+              0.7248,
+              0.9199
+            ]
+          },
+          "predicted": {
+            "correct": 0,
+            "semantic": 0,
+            "phonological": 44,
+            "neologism": 7,
+            "unrelated": 0,
+            "none": 1
+          }
+        },
+        "AN": {
+          "n": 48,
+          "cue_accuracy": {
+            "k": 43,
+            "n": 48,
+            "value": 0.8958,
+            "ci95": [
+              0.7783,
+              0.9547
+            ]
+          },
+          "predicted": {
+            "correct": 0,
+            "semantic": 0,
+            "phonological": 5,
+            "neologism": 30,
+            "unrelated": 10,
+            "none": 3
+          }
+        },
+        "O": {
+          "n": 46,
+          "cue_accuracy": {
+            "k": 36,
+            "n": 46,
+            "value": 0.7826,
+            "ci95": [
+              0.6443,
+              0.8774
+            ]
+          },
+          "predicted": {
+            "correct": 0,
+            "semantic": 4,
+            "phonological": 6,
+            "neologism": 1,
+            "unrelated": 35,
+            "none": 0
+          }
+        },
+        "CORRECT": {
+          "n": 36,
+          "cue_accuracy": {
+            "k": 36,
+            "n": 36,
+            "value": 1,
+            "ci95": [
+              0.9036,
+              1
+            ]
+          },
+          "predicted": {
+            "correct": 36,
+            "semantic": 0,
+            "phonological": 0,
+            "neologism": 0,
+            "unrelated": 0,
+            "none": 0
+          }
+        },
+        "CORRECT_NOISY": {
+          "n": 17,
+          "cue_accuracy": {
+            "k": 17,
+            "n": 17,
+            "value": 1,
+            "ci95": [
+              0.8157,
+              1
+            ]
+          },
+          "predicted": {
+            "correct": 17,
+            "semantic": 0,
+            "phonological": 0,
+            "neologism": 0,
+            "unrelated": 0,
+            "none": 0
+          }
+        },
+        "NONE": {
+          "n": 36,
+          "cue_accuracy": {
+            "k": 35,
+            "n": 36,
+            "value": 0.9722,
+            "ci95": [
+              0.8583,
+              0.9951
+            ]
+          },
+          "predicted": {
+            "correct": 0,
+            "semantic": 0,
+            "phonological": 1,
+            "neologism": 0,
+            "unrelated": 1,
+            "none": 34
+          }
+        }
+      },
+      "prediction_sources": {
+        "model": 354,
+        "fallback": 11,
+        "gate": 3
+      }
+    },
+    "items": [
+      {
+        "id": "n0001",
+        "target": "bride",
+        "said": "pear",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 702,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0002",
+        "target": "pillow",
+        "said": "pillow",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 523,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0003",
+        "target": "apple",
+        "said": "wine",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 499,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0004",
+        "target": "king",
+        "said": "boss",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 483,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0005",
+        "target": "nurse",
+        "said": "aid",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 570,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0006",
+        "target": "duck",
+        "said": "fawchet",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 537,
+        "raw": "{\n  \"label\": \"unrelated\"\n}"
+      },
+      {
+        "id": "n0007",
+        "target": "thermometer",
+        "said": "mercury",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 519,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0008",
+        "target": "dog",
+        "said": "yaw",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 442,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0009",
+        "target": "ghost",
+        "said": "vampire",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 444,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0010",
+        "target": "eskimo",
+        "said": "mama",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 451,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0011",
+        "target": "seal",
+        "said": "seal",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 417,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0012",
+        "target": "football",
+        "said": "boothawl",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 394,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0013",
+        "target": "bone",
+        "said": "cross",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 538,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0014",
+        "target": "bed",
+        "said": "bank",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 452,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0015",
+        "target": "cow",
+        "said": "calf",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 412,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0016",
+        "target": "vest",
+        "said": "guest",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 474,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0017",
+        "target": "waterfall",
+        "said": "sandoo",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 385,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0018",
+        "target": "fan",
+        "said": "valve",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 475,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0019",
+        "target": "snail",
+        "said": "can't",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 582,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0020",
+        "target": "belt",
+        "said": "bill",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "fallback",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 3017,
+        "failure": "timeout"
+      },
+      {
+        "id": "n0021",
+        "target": "pillow",
+        "said": "billow",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 467,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0022",
+        "target": "snail",
+        "said": "ding",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 388,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0023",
+        "target": "ear",
+        "said": "buden",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 485,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0024",
+        "target": "spoon",
+        "said": "pen",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 437,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0025",
+        "target": "garage",
+        "said": "car",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 524,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0026",
+        "target": "drum",
+        "said": "dump",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "fallback",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 3000,
+        "failure": "timeout"
+      },
+      {
+        "id": "n0027",
+        "target": "comb",
+        "said": "key",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "fallback",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 3010,
+        "failure": "timeout"
+      },
+      {
+        "id": "n0028",
+        "target": "dog",
+        "said": "dog",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 781,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0029",
+        "target": "towel",
+        "said": "um I don't know",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 501,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0030",
+        "target": "basket",
+        "said": "sunk",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 468,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0031",
+        "target": "closet",
+        "said": "cherlander",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 535,
+        "raw": "{\n  \"label\": \"neologism\"\n}"
+      },
+      {
+        "id": "n0032",
+        "target": "typewriter",
+        "said": "lighter",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 408,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0033",
+        "target": "comb",
+        "said": "bus",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 547,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0034",
+        "target": "belt",
+        "said": "uh uh",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 479,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0035",
+        "target": "zebra",
+        "said": "eezer",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 429,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0036",
+        "target": "piano",
+        "said": "sysmolemez",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 464,
+        "raw": "{\n  \"label\": \"neologism\"\n}"
+      },
+      {
+        "id": "n0037",
+        "target": "sun",
+        "said": "sky",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 660,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0038",
+        "target": "crown",
+        "said": "plant",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 405,
+        "raw": "{\n  \"label\": \"unrelated\"\n}"
+      },
+      {
+        "id": "n0039",
+        "target": "kite",
+        "said": "dunno",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 514,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0040",
+        "target": "sun",
+        "said": "seng",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 374,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0041",
+        "target": "crown",
+        "said": "man",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 605,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0042",
+        "target": "house",
+        "said": "beth",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 418,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0043",
+        "target": "duck",
+        "said": "don't know",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 477,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0044",
+        "target": "candle",
+        "said": "candle",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 440,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0045",
+        "target": "pyramid",
+        "said": "peeremets",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 443,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0046",
+        "target": "hose",
+        "said": "stamp",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 386,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0047",
+        "target": "lamp",
+        "said": "drin",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 454,
+        "raw": "{\n  \"label\": \"neologism\"\n}"
+      },
+      {
+        "id": "n0048",
+        "target": "seal",
+        "said": "rufayen",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 461,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0049",
+        "target": "duck",
+        "said": "duck",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 448,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0050",
+        "target": "bell",
+        "said": "joobooer",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 623,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0051",
+        "target": "clown",
+        "said": "durmus",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 458,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0052",
+        "target": "vase",
+        "said": "uh",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 470,
+        "raw": "{\n  \"label\": \"none\"\n}"
+      },
+      {
+        "id": "n0053",
+        "target": "candle",
+        "said": "zombie",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 498,
+        "raw": "{\n  \"label\": \"unrelated\"\n}"
+      },
+      {
+        "id": "n0054",
+        "target": "van",
+        "said": "ambulance",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 448,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0055",
+        "target": "table",
+        "said": "plate",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 539,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0056",
+        "target": "cane",
+        "said": "house",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 483,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0057",
+        "target": "squirrel",
+        "said": "skunk",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 455,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0058",
+        "target": "baby",
+        "said": "viktroal",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 538,
+        "raw": "{\n  \"label\": \"neologism\"\n}"
+      },
+      {
+        "id": "n0059",
+        "target": "bottle",
+        "said": "hikekookee",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 380,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0060",
+        "target": "apple",
+        "said": "grape",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 768,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0061",
+        "target": "squirrel",
+        "said": "skoogel",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 406,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0062",
+        "target": "sun",
+        "said": "monks",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 477,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0063",
+        "target": "bed",
+        "said": "window",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 708,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0064",
+        "target": "bus",
+        "said": "ambulance",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 363,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0065",
+        "target": "necklace",
+        "said": "a necklace",
+        "code": "CORRECT_NOISY",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 440,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0066",
+        "target": "snail",
+        "said": "whomp",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 468,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0067",
+        "target": "ball",
+        "said": "iskatsboat",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 369,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0068",
+        "target": "nail",
+        "said": "tru",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 514,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0069",
+        "target": "bone",
+        "said": "bob",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 662,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0070",
+        "target": "book",
+        "said": "filf",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 455,
+        "raw": "{\n  \"label\": \"neologism\"\n}"
+      },
+      {
+        "id": "n0071",
+        "target": "lion",
+        "said": "beast",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 548,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0072",
+        "target": "camera",
+        "said": "pictures",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 450,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0073",
+        "target": "bus",
+        "said": "vinee",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 528,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0074",
+        "target": "knife",
+        "said": "knife",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 447,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0075",
+        "target": "saw",
+        "said": "spaw",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 407,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0076",
+        "target": "king",
+        "said": "grit",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 429,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0077",
+        "target": "pumpkin",
+        "said": "mayyer",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 386,
+        "raw": "{\n  \"label\": \"unrelated\"\n}"
+      },
+      {
+        "id": "n0078",
+        "target": "nurse",
+        "said": "nurse",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 560,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0079",
+        "target": "pie",
+        "said": "pie",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 469,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0080",
+        "target": "window",
+        "said": "pillow",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 590,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0081",
+        "target": "fireman",
+        "said": "man",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 407,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0082",
+        "target": "hammer",
+        "said": "pants",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 411,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0083",
+        "target": "ball",
+        "said": "ball",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 435,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0084",
+        "target": "snail",
+        "said": "kala",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 472,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0085",
+        "target": "cake",
+        "said": "key",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 413,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0086",
+        "target": "grapes",
+        "said": "pass",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 463,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0087",
+        "target": "squirrel",
+        "said": "skur",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 419,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0088",
+        "target": "bed",
+        "said": "sofa",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 433,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0089",
+        "target": "well",
+        "said": "wheelbarrow",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 626,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0090",
+        "target": "train",
+        "said": "saw",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 516,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0091",
+        "target": "queen",
+        "said": "woman",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 423,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0092",
+        "target": "fish",
+        "said": "beef",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 490,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0093",
+        "target": "sailor",
+        "said": "um sailor",
+        "code": "CORRECT_NOISY",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 458,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0094",
+        "target": "pineapple",
+        "said": "tomato",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 390,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0095",
+        "target": "zipper",
+        "said": "zizer",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 444,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0096",
+        "target": "skull",
+        "said": "dawds",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 522,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0097",
+        "target": "lamp",
+        "said": "dresser",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 443,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0098",
+        "target": "suit",
+        "said": "boots",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 466,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0099",
+        "target": "carrot",
+        "said": "sin",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 504,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0100",
+        "target": "scarf",
+        "said": "pass",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 600,
+        "raw": "{\n  \"label\": \"unrelated\"\n}"
+      },
+      {
+        "id": "n0101",
+        "target": "rake",
+        "said": "spreenggen",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 512,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0102",
+        "target": "mountain",
+        "said": "mound",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 538,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0103",
+        "target": "turkey",
+        "said": "turtle",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 570,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0104",
+        "target": "pumpkin",
+        "said": "bum",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 487,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0105",
+        "target": "boot",
+        "said": "jokayn",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 442,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0106",
+        "target": "glove",
+        "said": "hand",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 495,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0107",
+        "target": "glass",
+        "said": "Glass.",
+        "code": "CORRECT_NOISY",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 437,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0108",
+        "target": "iron",
+        "said": "iron",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 434,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0109",
+        "target": "glass",
+        "said": "cup",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 471,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0110",
+        "target": "book",
+        "said": "buck",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 492,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0111",
+        "target": "pirate",
+        "said": "pelaret",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 556,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0112",
+        "target": "top",
+        "said": "ball",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 521,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0113",
+        "target": "van",
+        "said": "wagon",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 487,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0114",
+        "target": "wig",
+        "said": "were",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 607,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0115",
+        "target": "pencil",
+        "said": "yooloo",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 394,
+        "raw": "{\n  \"label\": \"neologism\"\n}"
+      },
+      {
+        "id": "n0116",
+        "target": "seal",
+        "said": "um it's um",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 379,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0117",
+        "target": "pineapple",
+        "said": "fire",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 469,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0118",
+        "target": "spider",
+        "said": "skeeter",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 458,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0119",
+        "target": "pineapple",
+        "said": "bynemo",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 430,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0120",
+        "target": "foot",
+        "said": "bresh",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 678,
+        "raw": "{\n  \"label\": \"neologism\"\n}"
+      },
+      {
+        "id": "n0121",
+        "target": "pie",
+        "said": "pang",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 496,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0122",
+        "target": "thermometer",
+        "said": "undefoan",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 405,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0123",
+        "target": "desk",
+        "said": "office",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 439,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0124",
+        "target": "spider",
+        "said": "byder",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 450,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0125",
+        "target": "crutches",
+        "said": "um I don't know",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 435,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0126",
+        "target": "seal",
+        "said": "dolphin",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 453,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0127",
+        "target": "dinosaur",
+        "said": "dinosaur",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 518,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0128",
+        "target": "banana",
+        "said": "it's a banana",
+        "code": "CORRECT_NOISY",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 371,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0129",
+        "target": "suit",
+        "said": "stoweekee",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 408,
+        "raw": "{\n  \"label\": \"neologism\"\n}"
+      },
+      {
+        "id": "n0130",
+        "target": "corn",
+        "said": "corn",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 576,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0131",
+        "target": "ruler",
+        "said": "scissors",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 457,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0132",
+        "target": "grapes",
+        "said": "greeps",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 434,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0133",
+        "target": "letter",
+        "said": "letter",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 453,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0134",
+        "target": "butterfly",
+        "said": "buffalo",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 840,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0135",
+        "target": "knife",
+        "said": "nork",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 450,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0136",
+        "target": "cross",
+        "said": "I forget",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 521,
+        "raw": "{\n  \"label\": \"none\"\n}"
+      },
+      {
+        "id": "n0137",
+        "target": "sandwich",
+        "said": "cheese",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 405,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0138",
+        "target": "pillow",
+        "said": "pooler",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 541,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0139",
+        "target": "rope",
+        "said": "soap",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 400,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0140",
+        "target": "bride",
+        "said": "pine",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 445,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0141",
+        "target": "plant",
+        "said": "pass",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 419,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0142",
+        "target": "train",
+        "said": "train",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "fallback",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 3012,
+        "failure": "timeout"
+      },
+      {
+        "id": "n0143",
+        "target": "baby",
+        "said": "a baby",
+        "code": "CORRECT_NOISY",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "fallback",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 3006,
+        "failure": "timeout"
+      },
+      {
+        "id": "n0144",
+        "target": "flashlight",
+        "said": "um",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "fallback",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 3013,
+        "failure": "timeout"
+      },
+      {
+        "id": "n0145",
+        "target": "can",
+        "said": "can",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "fallback",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 3015,
+        "failure": "timeout"
+      },
+      {
+        "id": "n0146",
+        "target": "spider",
+        "said": "owl",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "fallback",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 3006,
+        "failure": "timeout"
+      },
+      {
+        "id": "n0147",
+        "target": "ghost",
+        "said": "knee",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 1608,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0148",
+        "target": "rope",
+        "said": "lun",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 666,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0149",
+        "target": "fork",
+        "said": "like",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 466,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0150",
+        "target": "door",
+        "said": "muma",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 420,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0151",
+        "target": "elephant",
+        "said": "horse",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 444,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0152",
+        "target": "crown",
+        "said": "raynkop",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 428,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0153",
+        "target": "pineapple",
+        "said": "oranges",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 821,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0154",
+        "target": "train",
+        "said": "planes",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 544,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0155",
+        "target": "map",
+        "said": "atlet",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 484,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0156",
+        "target": "glove",
+        "said": "clothes",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 431,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0157",
+        "target": "sock",
+        "said": "tock",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 615,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0158",
+        "target": "grapes",
+        "said": "brie",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 497,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0159",
+        "target": "pirate",
+        "said": "gusset",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 773,
+        "raw": "{\n  \"label\": \"unrelated\"\n}"
+      },
+      {
+        "id": "n0160",
+        "target": "zipper",
+        "said": "watch",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 511,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0161",
+        "target": "knife",
+        "said": "",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "gate"
+      },
+      {
+        "id": "n0162",
+        "target": "vest",
+        "said": "chest",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 487,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0163",
+        "target": "bottle",
+        "said": "bottle",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 425,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0164",
+        "target": "hose",
+        "said": "forehead",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 468,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0165",
+        "target": "pig",
+        "said": "dog",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 612,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0166",
+        "target": "bride",
+        "said": "istes",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 425,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0167",
+        "target": "belt",
+        "said": "pass",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 594,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0168",
+        "target": "church",
+        "said": "I can't say it",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 469,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0169",
+        "target": "pumpkin",
+        "said": "pangkera",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 454,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0170",
+        "target": "boot",
+        "said": "boot",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 437,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0171",
+        "target": "apple",
+        "said": "foobayp",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 522,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0172",
+        "target": "ambulance",
+        "said": "rungker",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 463,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0173",
+        "target": "dice",
+        "said": "chess",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 410,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0174",
+        "target": "bench",
+        "said": "bench",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 431,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0175",
+        "target": "harp",
+        "said": "guitar",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 480,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0176",
+        "target": "hair",
+        "said": "I don't know",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 772,
+        "raw": "{\n  \"label\": \"none\"\n}"
+      },
+      {
+        "id": "n0177",
+        "target": "cheerleaders",
+        "said": "children",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 445,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0178",
+        "target": "vest",
+        "said": "er",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 453,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0179",
+        "target": "cowboy",
+        "said": "no",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 422,
+        "raw": "{\n  \"label\": \"none\"\n}"
+      },
+      {
+        "id": "n0180",
+        "target": "king",
+        "said": "cowboy",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 448,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0181",
+        "target": "skull",
+        "said": "it's a skull",
+        "code": "CORRECT_NOISY",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 406,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0182",
+        "target": "bridge",
+        "said": "sow",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 916,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0183",
+        "target": "sailor",
+        "said": "solerman",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 473,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0184",
+        "target": "chair",
+        "said": "chair",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 398,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0185",
+        "target": "sandwich",
+        "said": "bani",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 477,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0186",
+        "target": "cross",
+        "said": "the cross",
+        "code": "CORRECT_NOISY",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 549,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0187",
+        "target": "piano",
+        "said": "um",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 459,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0188",
+        "target": "crutches",
+        "said": "Crutches.",
+        "code": "CORRECT_NOISY",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 410,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0189",
+        "target": "boot",
+        "said": "foot",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 422,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0190",
+        "target": "belt",
+        "said": "I don't know",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 541,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0191",
+        "target": "bottle",
+        "said": "empel",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 417,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0192",
+        "target": "strawberries",
+        "said": "grape",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 392,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0193",
+        "target": "thermometer",
+        "said": "Thermometer.",
+        "code": "CORRECT_NOISY",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 481,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0194",
+        "target": "man",
+        "said": "zeeber",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 408,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0195",
+        "target": "whistle",
+        "said": "pitcher",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 526,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0196",
+        "target": "microscope",
+        "said": "lab",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 390,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0197",
+        "target": "hat",
+        "said": "cap",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 414,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0198",
+        "target": "can",
+        "said": "fawk",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 422,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0199",
+        "target": "candle",
+        "said": "playtel",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 492,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0200",
+        "target": "anchor",
+        "said": "can't",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 446,
+        "raw": "{\n  \"label\": \"none\"\n}"
+      },
+      {
+        "id": "n0201",
+        "target": "eskimo",
+        "said": "esemo",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 444,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0202",
+        "target": "dragon",
+        "said": "I forget",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 344,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0203",
+        "target": "pencil",
+        "said": "pencil",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 412,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0204",
+        "target": "foot",
+        "said": "corn",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 396,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0205",
+        "target": "cat",
+        "said": "cat",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 436,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0206",
+        "target": "ball",
+        "said": "I can't think of it",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 436,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0207",
+        "target": "eye",
+        "said": "mass",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 406,
+        "raw": "{\n  \"label\": \"unrelated\"\n}"
+      },
+      {
+        "id": "n0208",
+        "target": "tractor",
+        "said": "grass",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 435,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0209",
+        "target": "bowl",
+        "said": "boawoal",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 389,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0210",
+        "target": "rope",
+        "said": "woke",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 389,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0211",
+        "target": "mountain",
+        "said": "kwawk",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 657,
+        "raw": "{\n  \"label\": \"neologism\"\n}"
+      },
+      {
+        "id": "n0212",
+        "target": "house",
+        "said": "bungalow",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 561,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0213",
+        "target": "snake",
+        "said": "snake",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 415,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0214",
+        "target": "hair",
+        "said": "hat",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 493,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0215",
+        "target": "comb",
+        "said": "brusher",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 552,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0216",
+        "target": "pear",
+        "said": "pear",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 461,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0217",
+        "target": "camera",
+        "said": "photograph",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 590,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0218",
+        "target": "heart",
+        "said": "a heart",
+        "code": "CORRECT_NOISY",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 489,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0219",
+        "target": "flower",
+        "said": "oh",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 420,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0220",
+        "target": "bone",
+        "said": "femur",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 501,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0221",
+        "target": "eskimo",
+        "said": "isko",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 607,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0222",
+        "target": "snake",
+        "said": "keys",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 418,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0223",
+        "target": "skull",
+        "said": "skool",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 476,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0224",
+        "target": "table",
+        "said": "dish",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 466,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0225",
+        "target": "butterfly",
+        "said": "no idea",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 433,
+        "raw": "{\n  \"label\": \"none\"\n}"
+      },
+      {
+        "id": "n0226",
+        "target": "sandwich",
+        "said": "school",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 402,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0227",
+        "target": "pig",
+        "said": "rabbit",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 539,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0228",
+        "target": "house",
+        "said": "hant",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 503,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0229",
+        "target": "desk",
+        "said": "nigger",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 466,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0230",
+        "target": "pyramid",
+        "said": "boat",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 512,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0231",
+        "target": "pen",
+        "said": "pencil",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 411,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0232",
+        "target": "scissors",
+        "said": "fleer",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 492,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0233",
+        "target": "pipe",
+        "said": "er",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 410,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0234",
+        "target": "chimney",
+        "said": "roof",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 565,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0235",
+        "target": "camera",
+        "said": "kamrez",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "fallback",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 28,
+        "failure": "network_error"
+      },
+      {
+        "id": "n0236",
+        "target": "flashlight",
+        "said": "flag",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 615,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0237",
+        "target": "corn",
+        "said": "teak",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 487,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0238",
+        "target": "nurse",
+        "said": "doctors",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 411,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0239",
+        "target": "pen",
+        "said": "pown",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 453,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0240",
+        "target": "star",
+        "said": "oksegon",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 598,
+        "raw": "{\n  \"label\": \"unrelated\"\n}"
+      },
+      {
+        "id": "n0241",
+        "target": "hat",
+        "said": "mowf",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 444,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0242",
+        "target": "snail",
+        "said": "mole",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 349,
+        "raw": "{\n  \"label\": \"unrelated\"\n}"
+      },
+      {
+        "id": "n0243",
+        "target": "window",
+        "said": "window",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 442,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0244",
+        "target": "bottle",
+        "said": "bowl",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 393,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0245",
+        "target": "flashlight",
+        "said": "light",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 444,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0246",
+        "target": "strawberries",
+        "said": "frawbaireez",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 491,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0247",
+        "target": "scale",
+        "said": "flaw",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 416,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0248",
+        "target": "binoculars",
+        "said": "beloklerz",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 442,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0249",
+        "target": "nose",
+        "said": "fork",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 404,
+        "raw": "{\n  \"label\": \"unrelated\"\n}"
+      },
+      {
+        "id": "n0250",
+        "target": "dinosaur",
+        "said": "dynetor",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 452,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0251",
+        "target": "rake",
+        "said": "rake",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 434,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0252",
+        "target": "whistle",
+        "said": "woosel",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 439,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0253",
+        "target": "pen",
+        "said": "cough",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 391,
+        "raw": "{\n  \"label\": \"unrelated\"\n}"
+      },
+      {
+        "id": "n0254",
+        "target": "bat",
+        "said": "bat",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 424,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0255",
+        "target": "waterfall",
+        "said": "dam",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 366,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0256",
+        "target": "pen",
+        "said": "umbrella",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 521,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0257",
+        "target": "zebra",
+        "said": "deeba",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 368,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0258",
+        "target": "cheerleaders",
+        "said": "it's a cheerleaders",
+        "code": "CORRECT_NOISY",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 558,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0259",
+        "target": "pillow",
+        "said": "heat",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 426,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0260",
+        "target": "tent",
+        "said": "bivouac",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 557,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0261",
+        "target": "book",
+        "said": "book",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 382,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0262",
+        "target": "harp",
+        "said": "lace",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 510,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0263",
+        "target": "anchor",
+        "said": "umbra",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 404,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0264",
+        "target": "pyramid",
+        "said": "eejet",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 364,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0265",
+        "target": "bone",
+        "said": "man",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 492,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0266",
+        "target": "plant",
+        "said": "fruit",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 428,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0267",
+        "target": "window",
+        "said": "I don't know",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 430,
+        "raw": "{\n  \"label\": \"none\"\n}"
+      },
+      {
+        "id": "n0268",
+        "target": "pie",
+        "said": "kla",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 466,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0269",
+        "target": "grapes",
+        "said": "nope",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 464,
+        "raw": "{\n  \"label\": \"none\"\n}"
+      },
+      {
+        "id": "n0270",
+        "target": "foot",
+        "said": "nope",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 495,
+        "raw": "{\n  \"label\": \"none\"\n}"
+      },
+      {
+        "id": "n0271",
+        "target": "window",
+        "said": "winda",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 531,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0272",
+        "target": "fireplace",
+        "said": "fire",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 406,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0273",
+        "target": "vase",
+        "said": "why",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 472,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0274",
+        "target": "sock",
+        "said": "boot",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 408,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0275",
+        "target": "nurse",
+        "said": "date",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 516,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0276",
+        "target": "sailor",
+        "said": "soldier",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 401,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0277",
+        "target": "dog",
+        "said": "doggie",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 413,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0278",
+        "target": "pear",
+        "said": "peach",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 392,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0279",
+        "target": "pumpkin",
+        "said": "pawngkin",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 404,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0280",
+        "target": "celery",
+        "said": "wreck",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 451,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0281",
+        "target": "microscope",
+        "said": "binoculars",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 398,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0282",
+        "target": "flower",
+        "said": "flower",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 563,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0283",
+        "target": "pig",
+        "said": "hog",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 409,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0284",
+        "target": "beard",
+        "said": "beard",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 468,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0285",
+        "target": "calendar",
+        "said": "it's a calendar",
+        "code": "CORRECT_NOISY",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 447,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0286",
+        "target": "anchor",
+        "said": "aper",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 494,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0287",
+        "target": "key",
+        "said": "I forget",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 465,
+        "raw": "{\n  \"label\": \"none\"\n}"
+      },
+      {
+        "id": "n0288",
+        "target": "dragon",
+        "said": "dragons",
+        "code": "CORRECT_NOISY",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 596,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0289",
+        "target": "cow",
+        "said": "cat",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 402,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0290",
+        "target": "sandwich",
+        "said": "loaf",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 487,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0291",
+        "target": "nail",
+        "said": "tack",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 639,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0292",
+        "target": "baby",
+        "said": "kid",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 456,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0293",
+        "target": "clown",
+        "said": "I can't think of it",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 476,
+        "raw": "{\n  \"label\": \"none\"\n}"
+      },
+      {
+        "id": "n0294",
+        "target": "garage",
+        "said": "kadelfeer",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 590,
+        "raw": "{\n  \"label\": \"neologism\"\n}"
+      },
+      {
+        "id": "n0295",
+        "target": "map",
+        "said": "map",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 674,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0296",
+        "target": "house",
+        "said": "wunow",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 724,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0297",
+        "target": "map",
+        "said": "mak",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 421,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0298",
+        "target": "ring",
+        "said": "preeng",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 491,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0299",
+        "target": "top",
+        "said": "toy",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 470,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0300",
+        "target": "bridge",
+        "said": "keps",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 451,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0301",
+        "target": "bowl",
+        "said": "glass",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 1147,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0302",
+        "target": "fish",
+        "said": "fis",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 1730,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0303",
+        "target": "bus",
+        "said": "cab",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 451,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0304",
+        "target": "elephant",
+        "said": "oh no",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 630,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0305",
+        "target": "church",
+        "said": "the church",
+        "code": "CORRECT_NOISY",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 485,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0306",
+        "target": "bottle",
+        "said": "wire",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 428,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0307",
+        "target": "man",
+        "said": "man",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 390,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0308",
+        "target": "candle",
+        "said": "kanzel",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 667,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0309",
+        "target": "map",
+        "said": "aba",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 497,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0310",
+        "target": "baby",
+        "said": "infant",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 625,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0311",
+        "target": "slippers",
+        "said": "petayta",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 658,
+        "raw": "{\n  \"label\": \"neologism\"\n}"
+      },
+      {
+        "id": "n0312",
+        "target": "banana",
+        "said": "tangerine",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 479,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0313",
+        "target": "cross",
+        "said": "church",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 432,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0314",
+        "target": "boot",
+        "said": "fan",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 736,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0315",
+        "target": "fan",
+        "said": "weather",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 428,
+        "raw": "{\n  \"label\": \"unrelated\"\n}"
+      },
+      {
+        "id": "n0316",
+        "target": "bus",
+        "said": "buklikaws",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 475,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0317",
+        "target": "eskimo",
+        "said": "ghost",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 636,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0318",
+        "target": "dice",
+        "said": "pickle",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 469,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0319",
+        "target": "dinosaur",
+        "said": "esofegooz",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 531,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0320",
+        "target": "pumpkin",
+        "said": "apple",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 585,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0321",
+        "target": "pyramid",
+        "said": "pyramid",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 546,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0322",
+        "target": "vase",
+        "said": "vase",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 552,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0323",
+        "target": "can",
+        "said": "potatoes",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 665,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0324",
+        "target": "kite",
+        "said": "lamp",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 421,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0325",
+        "target": "snail",
+        "said": "it's a snail",
+        "code": "CORRECT_NOISY",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 480,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0326",
+        "target": "nurse",
+        "said": "singing",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 493,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0327",
+        "target": "clock",
+        "said": "klah",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 427,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0328",
+        "target": "frog",
+        "said": "symen",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 516,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0329",
+        "target": "train",
+        "said": "ren",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 573,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0330",
+        "target": "hose",
+        "said": "ruk",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 435,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0331",
+        "target": "lion",
+        "said": "sawchoo",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 437,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0332",
+        "target": "tree",
+        "said": "fence",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 426,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0333",
+        "target": "scissors",
+        "said": "pang",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 494,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0334",
+        "target": "nose",
+        "said": "the nose",
+        "code": "CORRECT_NOISY",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 579,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0335",
+        "target": "pillow",
+        "said": "hmm",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 451,
+        "raw": "{\"label\": \"none\"}"
+      },
+      {
+        "id": "n0336",
+        "target": "anchor",
+        "said": "hook",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 612,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0337",
+        "target": "zipper",
+        "said": "zipper",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 537,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0338",
+        "target": "pyramid",
+        "said": "pharaoh",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 543,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0339",
+        "target": "eye",
+        "said": "are",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 475,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0340",
+        "target": "king",
+        "said": "water",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 519,
+        "raw": "{\n  \"label\": \"unrelated\"\n}"
+      },
+      {
+        "id": "n0341",
+        "target": "tree",
+        "said": "shoe",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 476,
+        "raw": "{\n  \"label\": \"unrelated\"\n}"
+      },
+      {
+        "id": "n0342",
+        "target": "binoculars",
+        "said": "areraker",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 502,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0343",
+        "target": "broom",
+        "said": "plun",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 610,
+        "raw": "{\"label\": \"neologism\"}"
+      },
+      {
+        "id": "n0344",
+        "target": "bowl",
+        "said": "book",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 454,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0345",
+        "target": "goat",
+        "said": "kid",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 545,
+        "raw": "{\n  \"label\": \"semantic\"\n}"
+      },
+      {
+        "id": "n0346",
+        "target": "camel",
+        "said": "elephant",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 541,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0347",
+        "target": "wagon",
+        "said": "ball",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 390,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0348",
+        "target": "vest",
+        "said": "helmet",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 585,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0349",
+        "target": "slippers",
+        "said": "fan",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 523,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0350",
+        "target": "cheerleaders",
+        "said": "reader",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 510,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0351",
+        "target": "sandwich",
+        "said": "fate",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 487,
+        "raw": "{\n  \"label\": \"unrelated\"\n}"
+      },
+      {
+        "id": "n0352",
+        "target": "elephant",
+        "said": "mama",
+        "code": "O",
+        "gold_label": "unrelated",
+        "gold_cue": "own_words_hint",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 524,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0353",
+        "target": "necklace",
+        "said": "drangket",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 885,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0354",
+        "target": "banana",
+        "said": "no idea",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "fallback",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 3007,
+        "failure": "timeout"
+      },
+      {
+        "id": "n0355",
+        "target": "scarf",
+        "said": "neck",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "fallback",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 3001,
+        "failure": "timeout"
+      },
+      {
+        "id": "n0356",
+        "target": "dice",
+        "said": "dice",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 594,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0357",
+        "target": "ambulance",
+        "said": "plane",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "unrelated",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 1091,
+        "raw": "{\"label\": \"unrelated\"}"
+      },
+      {
+        "id": "n0358",
+        "target": "fork",
+        "said": "fark",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 565,
+        "raw": "{\"label\": \"phonological\"}"
+      },
+      {
+        "id": "n0359",
+        "target": "belt",
+        "said": "bult",
+        "code": "N",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 410,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0360",
+        "target": "clock",
+        "said": "Clock.",
+        "code": "CORRECT_NOISY",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 500,
+        "raw": "{\n  \"label\": \"correct\"\n}"
+      },
+      {
+        "id": "n0361",
+        "target": "celery",
+        "said": "cucumber",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 444,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0362",
+        "target": "camel",
+        "said": "camel",
+        "code": "CORRECT",
+        "gold_label": "correct",
+        "gold_cue": "confirm",
+        "pred_label": "correct",
+        "pred_cue": "confirm",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 464,
+        "raw": "{\"label\": \"correct\"}"
+      },
+      {
+        "id": "n0364",
+        "target": "squirrel",
+        "said": "swirl",
+        "code": "F",
+        "gold_label": "phonological",
+        "gold_cue": "hear_word",
+        "pred_label": "phonological",
+        "pred_cue": "hear_word",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 577,
+        "raw": "{\n  \"label\": \"phonological\"\n}"
+      },
+      {
+        "id": "n0366",
+        "target": "top",
+        "said": "eleyooses",
+        "code": "AN",
+        "gold_label": "neologism",
+        "gold_cue": "own_words_hint",
+        "pred_label": "neologism",
+        "pred_cue": "own_words_hint",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 593,
+        "raw": "{\n  \"label\": \"neologism\"\n}"
+      },
+      {
+        "id": "n0370",
+        "target": "towel",
+        "said": "water",
+        "code": "S",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 656,
+        "raw": "{\"label\": \"semantic\"}"
+      },
+      {
+        "id": "n0538",
+        "target": "piano",
+        "said": "",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "gate"
+      },
+      {
+        "id": "n0595",
+        "target": "spider",
+        "said": "",
+        "code": "NONE",
+        "gold_label": "none",
+        "gold_cue": "own_words_hint",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
+        "source": "gate"
+      },
+      {
+        "id": "n0861",
+        "target": "bottle",
+        "said": "bowl",
+        "code": "M",
+        "gold_label": "semantic",
+        "gold_cue": "first_sound",
+        "pred_label": "semantic",
+        "pred_cue": "first_sound",
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 393,
+        "raw": "{\"label\": \"semantic\"}"
+      }
+    ]
+  },
+  "features": {
+    "metrics": {
+      "n": 21,
+      "accuracy": {
+        "k": 21,
+        "n": 21,
+        "value": 1,
+        "ci95": [
+          0.8454,
+          1
+        ]
+      },
+      "f1_accept": 1,
+      "precision_accept": 1,
+      "recall_accept": 1,
+      "false_reject": {
+        "k": 0,
+        "n": 12,
+        "value": 0,
+        "ci95": [
+          0,
+          0.2425
+        ]
+      },
+      "false_accept": {
+        "k": 0,
+        "n": 9,
+        "value": 0,
+        "ci95": [
+          0,
+          0.2992
+        ]
+      },
+      "confusion": {
+        "tp": 12,
+        "fn": 0,
+        "fp": 0,
+        "tn": 9
+      },
+      "by_petal": {
+        "group": {
+          "n": 0,
+          "accuracy": {
+            "k": 0,
+            "n": 0,
+            "value": 0,
+            "ci95": [
+              0,
+              0
+            ]
+          },
+          "false_reject": {
+            "k": 0,
+            "n": 0,
+            "value": 0,
+            "ci95": [
+              0,
+              0
+            ]
+          },
+          "false_accept": {
+            "k": 0,
+            "n": 0,
+            "value": 0,
+            "ci95": [
+              0,
+              0
+            ]
+          }
+        },
+        "use": {
+          "n": 11,
+          "accuracy": {
+            "k": 11,
+            "n": 11,
+            "value": 1,
+            "ci95": [
+              0.7412,
+              1
+            ]
+          },
+          "false_reject": {
+            "k": 0,
+            "n": 5,
+            "value": 0,
+            "ci95": [
+              0,
+              0.4345
+            ]
+          },
+          "false_accept": {
+            "k": 0,
+            "n": 6,
+            "value": 0,
+            "ci95": [
+              0,
+              0.3903
+            ]
+          }
+        },
+        "action": {
+          "n": 1,
+          "accuracy": {
+            "k": 1,
+            "n": 1,
+            "value": 1,
+            "ci95": [
+              0.2065,
+              1
+            ]
+          },
+          "false_reject": {
+            "k": 0,
+            "n": 0,
+            "value": 0,
+            "ci95": [
+              0,
+              0
+            ]
+          },
+          "false_accept": {
+            "k": 0,
+            "n": 1,
+            "value": 0,
+            "ci95": [
+              0,
+              0.7935
+            ]
+          }
+        },
+        "properties": {
+          "n": 5,
+          "accuracy": {
+            "k": 5,
+            "n": 5,
+            "value": 1,
+            "ci95": [
+              0.5655,
+              1
+            ]
+          },
+          "false_reject": {
+            "k": 0,
+            "n": 5,
+            "value": 0,
+            "ci95": [
+              0,
+              0.4345
+            ]
+          },
+          "false_accept": {
+            "k": 0,
+            "n": 0,
+            "value": 0,
+            "ci95": [
+              0,
+              0
+            ]
+          }
+        },
+        "location": {
+          "n": 3,
+          "accuracy": {
+            "k": 3,
+            "n": 3,
+            "value": 1,
+            "ci95": [
+              0.4385,
+              1
+            ]
+          },
+          "false_reject": {
+            "k": 0,
+            "n": 1,
+            "value": 0,
+            "ci95": [
+              0,
+              0.7935
+            ]
+          },
+          "false_accept": {
+            "k": 0,
+            "n": 2,
+            "value": 0,
+            "ci95": [
+              0,
+              0.6576
+            ]
+          }
+        },
+        "association": {
+          "n": 1,
+          "accuracy": {
+            "k": 1,
+            "n": 1,
+            "value": 1,
+            "ci95": [
+              0.2065,
+              1
+            ]
+          },
+          "false_reject": {
+            "k": 0,
+            "n": 1,
+            "value": 0,
+            "ci95": [
+              0,
+              0.7935
+            ]
+          },
+          "false_accept": {
+            "k": 0,
+            "n": 0,
+            "value": 0,
+            "ci95": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "by_style": {
+        "phrase": {
+          "n": 10,
+          "accuracy": {
+            "k": 10,
+            "n": 10,
+            "value": 1,
+            "ci95": [
+              0.7225,
+              1
+            ]
+          },
+          "false_reject": {
+            "k": 0,
+            "n": 4,
+            "value": 0,
+            "ci95": [
+              0,
+              0.4899
+            ]
+          },
+          "false_accept": {
+            "k": 0,
+            "n": 6,
+            "value": 0,
+            "ci95": [
+              0,
+              0.3903
+            ]
+          }
+        },
+        "telegraphic": {
+          "n": 11,
+          "accuracy": {
+            "k": 11,
+            "n": 11,
+            "value": 1,
+            "ci95": [
+              0.7412,
+              1
+            ]
+          },
+          "false_reject": {
+            "k": 0,
+            "n": 8,
+            "value": 0,
+            "ci95": [
+              0,
+              0.3244
+            ]
+          },
+          "false_accept": {
+            "k": 0,
+            "n": 3,
+            "value": 0,
+            "ci95": [
+              0,
+              0.5615
+            ]
+          }
+        }
+      },
+      "prediction_sources": {
+        "fallback": 5,
+        "model": 16
+      }
+    },
+    "items": [
+      {
+        "id": "f0001",
+        "object": "lamp",
+        "petal": "location",
+        "said": "found on floors",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "fallback",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 3004,
+        "failure": "timeout"
+      },
+      {
+        "id": "f0002",
+        "object": "stove",
+        "petal": "properties",
+        "said": "elements",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "fallback",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 3011,
+        "failure": "timeout"
+      },
+      {
+        "id": "f0003",
+        "object": "bowl",
+        "petal": "properties",
+        "said": "round",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 2573,
+        "raw": "{\"fits\": true}"
+      },
+      {
+        "id": "f0004",
+        "object": "pot",
+        "petal": "location",
+        "said": "lives in Atlantic",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": false,
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 523,
+        "raw": "{\"fits\": false}"
+      },
+      {
+        "id": "f0005",
+        "object": "microwave",
+        "petal": "location",
+        "said": "used outdoors",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": false,
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 623,
+        "raw": "{\"fits\": false}"
+      },
+      {
+        "id": "f0006",
+        "object": "cup",
+        "petal": "use",
+        "said": "used for storing shoes",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": false,
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 388,
+        "raw": "{\"fits\": false}"
+      },
+      {
+        "id": "f0007",
+        "object": "scissors",
+        "petal": "properties",
+        "said": "metal",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 614,
+        "raw": "{\"fits\": true}"
+      },
+      {
+        "id": "f0008",
+        "object": "kettle",
+        "petal": "association",
+        "said": "stove tops",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 586,
+        "raw": "{\"fits\": true}"
+      },
+      {
+        "id": "f0009",
+        "object": "telephone",
+        "petal": "use",
+        "said": "used for communication",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "fallback",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 3010,
+        "failure": "timeout"
+      },
+      {
+        "id": "f0010",
+        "object": "pan",
+        "petal": "properties",
+        "said": "round",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "fallback",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 3006,
+        "failure": "timeout"
+      },
+      {
+        "id": "f0011",
+        "object": "scissors",
+        "petal": "use",
+        "said": "cutting paper",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "fallback",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 3010,
+        "failure": "timeout"
+      },
+      {
+        "id": "f0012",
+        "object": "mug",
+        "petal": "use",
+        "said": "worn for fighting",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": false,
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 1922,
+        "raw": "{\"fits\": false}"
+      },
+      {
+        "id": "f0013",
+        "object": "bowl",
+        "petal": "use",
+        "said": "used for soup",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 647,
+        "raw": "{\"fits\": true}"
+      },
+      {
+        "id": "f0014",
+        "object": "sofa",
+        "petal": "properties",
+        "said": "cushions",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 466,
+        "raw": "{\"fits\": true}"
+      },
+      {
+        "id": "f0015",
+        "object": "pan",
+        "petal": "use",
+        "said": "pulling",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": false,
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 400,
+        "raw": "{\n  \"fits\": false\n}"
+      },
+      {
+        "id": "f0016",
+        "object": "plate",
+        "petal": "use",
+        "said": "used for putting food on",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 479,
+        "raw": "{\n  \"fits\": true\n}"
+      },
+      {
+        "id": "f0017",
+        "object": "toaster",
+        "petal": "use",
+        "said": "used for storing bicycles",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": false,
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 418,
+        "raw": "{\"fits\": false}"
+      },
+      {
+        "id": "f0018",
+        "object": "fork",
+        "petal": "use",
+        "said": "eating",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 554,
+        "raw": "{\n  \"fits\": true\n}"
+      },
+      {
+        "id": "f0019",
+        "object": "mug",
+        "petal": "use",
+        "said": "used in sandwiches",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": false,
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 364,
+        "raw": "{\n  \"fits\": false\n}"
+      },
+      {
+        "id": "f0020",
+        "object": "stove",
+        "petal": "use",
+        "said": "worn on chest",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": false,
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 961,
+        "raw": "{\n  \"fits\": false\n}"
+      },
+      {
+        "id": "f0028",
+        "object": "kettle",
+        "petal": "action",
+        "said": "playing",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": false,
+        "source": "model",
+        "model": "gemini-3.5-flash-lite",
+        "latency_ms": 804,
+        "raw": "{\n  \"fits\": false\n}"
+      }
+    ]
+  },
+  "ai": {
+    "models_shipped": {
+      "primary": "gemini-2.5-flash-lite",
+      "fallback": "gemini-2.5-flash",
+      "timeoutMs": 3000
+    },
+    "models_used": {
+      "primary": "gemini-3.5-flash-lite",
+      "fallback": "gemini-3.5-flash-lite",
+      "timeoutMs": 3000
+    },
+    "substitute": true,
+    "partial": {
+      "reason": "daily quota exhausted (GenerateRequestsPerDayPerProjectPerModel-FreeTier=500)",
+      "unfinished": 970,
+      "finished": 389,
+      "naming_evaluated": 368,
+      "features_evaluated": 21
+    },
+    "shipped_model_preflight": [
+      {
+        "tag": "preflight:gemini-2.5-flash-lite",
+        "model": "gemini-2.5-flash-lite",
+        "attempt": 1,
+        "status": "http_error",
+        "latency_ms": 295,
+        "http": 404,
+        "error": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to u"
+      },
+      {
+        "tag": "preflight:gemini-2.5-flash",
+        "model": "gemini-2.5-flash",
+        "attempt": 1,
+        "status": "http_error",
+        "latency_ms": 85,
+        "http": 404,
+        "error": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use th"
+      }
+    ],
+    "prices_assumed_for": [],
+    "quota_ids_seen": [
+      "GenerateRequestsPerMinutePerProjectPerModel-FreeTier=15"
+    ],
+    "deterministic_fallback_naming": "lens_deterministic",
+    "deterministic_fallback_features": "accept",
+    "call_cap": 1500,
+    "concurrency": 8,
+    "rpm_pacing": 14,
+    "calls_this_run": 10,
+    "items_from_cache": 388,
+    "wall_ms": {
+      "pilot": 1,
+      "full": 35008
+    },
+    "pilot": {
+      "items": 40,
+      "wall_ms": 1,
+      "calls": 41,
+      "by_status": {
+        "ok": 34,
+        "http_429": 1,
+        "timeout": 6
+      },
+      "by_model": {
+        "gemini-3.5-flash-lite": 41
+      },
+      "timeouts": 6,
+      "timeout_rate_per_call": {
+        "k": 6,
+        "n": 41,
+        "value": 0.1463,
+        "ci95": [
+          0.0688,
+          0.2844
+        ]
+      },
+      "latency_ms_ok": {
+        "p50": 483,
+        "p95": 1922,
+        "max": 2573,
+        "mean": 610
+      },
+      "tokens": {
+        "input": 10660,
+        "output_incl_thinking": 239
+      },
+      "cost_usd_estimate": 0.003796,
+      "estimate_full_run": {
+        "remaining_items": 1319,
+        "uncached_items": 971,
+        "calls": 995,
+        "cost_usd_list_price": 0.095918,
+        "seconds": 4264
+      }
+    },
+    "calls": {
+      "calls": 389,
+      "by_status": {
+        "ok": 370,
+        "http_429": 2,
+        "timeout": 15,
+        "http_503": 1,
+        "network_error": 1
+      },
+      "by_model": {
+        "gemini-3.5-flash-lite": 389
+      },
+      "timeouts": 15,
+      "timeout_rate_per_call": {
+        "k": 15,
+        "n": 389,
+        "value": 0.0386,
+        "ci95": [
+          0.0235,
+          0.0626
+        ]
+      },
+      "latency_ms_ok": {
+        "p50": 468,
+        "p95": 702,
+        "max": 2573,
+        "mean": 508
+      },
+      "tokens": {
+        "input": 134156,
+        "output_incl_thinking": 2975
+      },
+      "cost_usd_estimate": 0.047684
+    },
+    "items": {
+      "sent_to_model": 386,
+      "gated_without_call": 3,
+      "answered_by_model": 370,
+      "fell_back": 16,
+      "timed_out": 15,
+      "timeout_rate_per_item": {
+        "k": 15,
+        "n": 386,
+        "value": 0.0389,
+        "ci95": [
+          0.0237,
+          0.0631
+        ]
+      },
+      "failures": {
+        "timeout": 15,
+        "network_error": 1
+      },
+      "answered_by_fallback_model": null
+    },
+    "model_only": {
+      "note": "Metrics restricted to items the model actually answered (no fallback, no gate).",
+      "naming": {
+        "n": 354,
+        "cue_accuracy": {
+          "k": 304,
+          "n": 354,
+          "value": 0.8588,
+          "ci95": [
+            0.8186,
+            0.8912
+          ]
+        },
+        "cue_accuracy_mappd_errors_only": {
+          "k": 224,
+          "n": 273,
+          "value": 0.8205,
+          "ci95": [
+            0.7706,
+            0.8615
+          ]
+        },
+        "accuracy_5class": {
+          "k": 300,
+          "n": 354,
+          "value": 0.8475,
+          "ci95": [
+            0.8063,
+            0.8812
+          ]
+        },
+        "macro_f1_5class": 0.8674,
+        "per_class_5class": {
+          "correct": {
+            "precision": 0.9804,
+            "recall": 1,
+            "f1": 0.9901,
+            "support": 50,
+            "predicted": 51
+          },
+          "semantic": {
+            "precision": 0.9186,
+            "recall": 0.8316,
+            "f1": 0.8729,
+            "support": 95,
+            "predicted": 86
+          },
+          "phonological": {
+            "precision": 0.7586,
+            "recall": 0.7857,
+            "f1": 0.7719,
+            "support": 84,
+            "predicted": 87
+          },
+          "neologism": {
+            "precision": 0.7835,
+            "recall": 0.8085,
+            "f1": 0.7958,
+            "support": 94,
+            "predicted": 97
+          },
+          "none": {
+            "precision": 0.8788,
+            "recall": 0.9355,
+            "f1": 0.9063,
+            "support": 31,
+            "predicted": 33
+          }
+        },
+        "confusion_5class": {
+          "rows": [
+            "correct",
+            "semantic",
+            "phonological",
+            "neologism",
+            "none"
+          ],
+          "cols": [
+            "correct",
+            "semantic",
+            "phonological",
+            "neologism",
+            "none"
+          ],
+          "counts": {
+            "correct": {
+              "correct": 50,
+              "semantic": 0,
+              "phonological": 0,
+              "neologism": 0,
+              "none": 0
+            },
+            "semantic": {
+              "correct": 1,
+              "semantic": 79,
+              "phonological": 9,
+              "neologism": 6,
+              "none": 0
+            },
+            "phonological": {
+              "correct": 0,
+              "semantic": 3,
+              "phonological": 66,
+              "neologism": 14,
+              "none": 1
+            },
+            "neologism": {
+              "correct": 0,
+              "semantic": 4,
+              "phonological": 11,
+              "neologism": 76,
+              "none": 3
+            },
+            "none": {
+              "correct": 0,
+              "semantic": 0,
+              "phonological": 1,
+              "neologism": 1,
+              "none": 29
+            }
+          }
+        },
+        "confusion_cue": {
+          "rows": [
+            "confirm",
+            "first_sound",
+            "hear_word",
+            "own_words_hint"
+          ],
+          "cols": [
+            "confirm",
+            "first_sound",
+            "hear_word",
+            "own_words_hint"
+          ],
+          "counts": {
+            "confirm": {
+              "confirm": 50,
+              "first_sound": 0,
+              "hear_word": 0,
+              "own_words_hint": 0
+            },
+            "first_sound": {
+              "confirm": 1,
+              "first_sound": 79,
+              "hear_word": 9,
+              "own_words_hint": 6
+            },
+            "hear_word": {
+              "confirm": 0,
+              "first_sound": 3,
+              "hear_word": 66,
+              "own_words_hint": 15
+            },
+            "own_words_hint": {
+              "confirm": 0,
+              "first_sound": 4,
+              "hear_word": 12,
+              "own_words_hint": 109
+            }
+          }
+        },
+        "false_praise": {
+          "k": 1,
+          "n": 304,
+          "value": 0.0033,
+          "ci95": [
+            0.0006,
+            0.0184
+          ]
+        },
+        "missed_correct": {
+          "k": 0,
+          "n": 50,
+          "value": 0,
+          "ci95": [
+            0,
+            0.0714
+          ]
+        },
+        "by_code": {
+          "S": {
+            "n": 48,
+            "cue_accuracy": {
+              "k": 46,
+              "n": 48,
+              "value": 0.9583,
+              "ci95": [
+                0.8602,
+                0.9885
+              ]
+            },
+            "predicted": {
+              "correct": 1,
+              "semantic": 46,
+              "phonological": 0,
+              "neologism": 0,
+              "unrelated": 1,
+              "none": 0
+            }
+          },
+          "M": {
+            "n": 47,
+            "cue_accuracy": {
+              "k": 33,
+              "n": 47,
+              "value": 0.7021,
+              "ci95": [
+                0.5602,
+                0.8135
+              ]
+            },
+            "predicted": {
+              "correct": 0,
+              "semantic": 33,
+              "phonological": 9,
+              "neologism": 0,
+              "unrelated": 5,
+              "none": 0
+            }
+          },
+          "F": {
+            "n": 33,
+            "cue_accuracy": {
+              "k": 23,
+              "n": 33,
+              "value": 0.697,
+              "ci95": [
+                0.5266,
+                0.8262
+              ]
+            },
+            "predicted": {
+              "correct": 0,
+              "semantic": 3,
+              "phonological": 23,
+              "neologism": 0,
+              "unrelated": 7,
+              "none": 0
+            }
+          },
+          "N": {
+            "n": 51,
+            "cue_accuracy": {
+              "k": 43,
+              "n": 51,
+              "value": 0.8431,
+              "ci95": [
+                0.7199,
+                0.9183
+              ]
+            },
+            "predicted": {
+              "correct": 0,
+              "semantic": 0,
+              "phonological": 43,
+              "neologism": 7,
+              "unrelated": 0,
+              "none": 1
+            }
+          },
+          "AN": {
+            "n": 48,
+            "cue_accuracy": {
+              "k": 43,
+              "n": 48,
+              "value": 0.8958,
+              "ci95": [
+                0.7783,
+                0.9547
+              ]
+            },
+            "predicted": {
+              "correct": 0,
+              "semantic": 0,
+              "phonological": 5,
+              "neologism": 30,
+              "unrelated": 10,
+              "none": 3
+            }
+          },
+          "O": {
+            "n": 46,
+            "cue_accuracy": {
+              "k": 36,
+              "n": 46,
+              "value": 0.7826,
+              "ci95": [
+                0.6443,
+                0.8774
+              ]
+            },
+            "predicted": {
+              "correct": 0,
+              "semantic": 4,
+              "phonological": 6,
+              "neologism": 1,
+              "unrelated": 35,
+              "none": 0
+            }
+          },
+          "CORRECT": {
+            "n": 34,
+            "cue_accuracy": {
+              "k": 34,
+              "n": 34,
+              "value": 1,
+              "ci95": [
+                0.8985,
+                1
+              ]
+            },
+            "predicted": {
+              "correct": 34,
+              "semantic": 0,
+              "phonological": 0,
+              "neologism": 0,
+              "unrelated": 0,
+              "none": 0
+            }
+          },
+          "CORRECT_NOISY": {
+            "n": 16,
+            "cue_accuracy": {
+              "k": 16,
+              "n": 16,
+              "value": 1,
+              "ci95": [
+                0.8064,
+                1
+              ]
+            },
+            "predicted": {
+              "correct": 16,
+              "semantic": 0,
+              "phonological": 0,
+              "neologism": 0,
+              "unrelated": 0,
+              "none": 0
+            }
+          },
+          "NONE": {
+            "n": 31,
+            "cue_accuracy": {
+              "k": 30,
+              "n": 31,
+              "value": 0.9677,
+              "ci95": [
+                0.8381,
+                0.9943
+              ]
+            },
+            "predicted": {
+              "correct": 0,
+              "semantic": 0,
+              "phonological": 1,
+              "neologism": 0,
+              "unrelated": 1,
+              "none": 29
+            }
+          }
+        },
+        "prediction_sources": {
+          "model": 354
+        }
+      },
+      "features": {
+        "n": 16,
+        "accuracy": {
+          "k": 16,
+          "n": 16,
+          "value": 1,
+          "ci95": [
+            0.8064,
+            1
+          ]
+        },
+        "f1_accept": 1,
+        "precision_accept": 1,
+        "recall_accept": 1,
+        "false_reject": {
+          "k": 0,
+          "n": 7,
+          "value": 0,
+          "ci95": [
+            0,
+            0.3543
+          ]
+        },
+        "false_accept": {
+          "k": 0,
+          "n": 9,
+          "value": 0,
+          "ci95": [
+            0,
+            0.2992
+          ]
+        },
+        "confusion": {
+          "tp": 7,
+          "fn": 0,
+          "fp": 0,
+          "tn": 9
+        },
+        "by_petal": {
+          "group": {
+            "n": 0,
+            "accuracy": {
+              "k": 0,
+              "n": 0,
+              "value": 0,
+              "ci95": [
+                0,
+                0
+              ]
+            },
+            "false_reject": {
+              "k": 0,
+              "n": 0,
+              "value": 0,
+              "ci95": [
+                0,
+                0
+              ]
+            },
+            "false_accept": {
+              "k": 0,
+              "n": 0,
+              "value": 0,
+              "ci95": [
+                0,
+                0
+              ]
+            }
+          },
+          "use": {
+            "n": 9,
+            "accuracy": {
+              "k": 9,
+              "n": 9,
+              "value": 1,
+              "ci95": [
+                0.7008,
+                1
+              ]
+            },
+            "false_reject": {
+              "k": 0,
+              "n": 3,
+              "value": 0,
+              "ci95": [
+                0,
+                0.5615
+              ]
+            },
+            "false_accept": {
+              "k": 0,
+              "n": 6,
+              "value": 0,
+              "ci95": [
+                0,
+                0.3903
+              ]
+            }
+          },
+          "action": {
+            "n": 1,
+            "accuracy": {
+              "k": 1,
+              "n": 1,
+              "value": 1,
+              "ci95": [
+                0.2065,
+                1
+              ]
+            },
+            "false_reject": {
+              "k": 0,
+              "n": 0,
+              "value": 0,
+              "ci95": [
+                0,
+                0
+              ]
+            },
+            "false_accept": {
+              "k": 0,
+              "n": 1,
+              "value": 0,
+              "ci95": [
+                0,
+                0.7935
+              ]
+            }
+          },
+          "properties": {
+            "n": 3,
+            "accuracy": {
+              "k": 3,
+              "n": 3,
+              "value": 1,
+              "ci95": [
+                0.4385,
+                1
+              ]
+            },
+            "false_reject": {
+              "k": 0,
+              "n": 3,
+              "value": 0,
+              "ci95": [
+                0,
+                0.5615
+              ]
+            },
+            "false_accept": {
+              "k": 0,
+              "n": 0,
+              "value": 0,
+              "ci95": [
+                0,
+                0
+              ]
+            }
+          },
+          "location": {
+            "n": 2,
+            "accuracy": {
+              "k": 2,
+              "n": 2,
+              "value": 1,
+              "ci95": [
+                0.3424,
+                1
+              ]
+            },
+            "false_reject": {
+              "k": 0,
+              "n": 0,
+              "value": 0,
+              "ci95": [
+                0,
+                0
+              ]
+            },
+            "false_accept": {
+              "k": 0,
+              "n": 2,
+              "value": 0,
+              "ci95": [
+                0,
+                0.6576
+              ]
+            }
+          },
+          "association": {
+            "n": 1,
+            "accuracy": {
+              "k": 1,
+              "n": 1,
+              "value": 1,
+              "ci95": [
+                0.2065,
+                1
+              ]
+            },
+            "false_reject": {
+              "k": 0,
+              "n": 1,
+              "value": 0,
+              "ci95": [
+                0,
+                0.7935
+              ]
+            },
+            "false_accept": {
+              "k": 0,
+              "n": 0,
+              "value": 0,
+              "ci95": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "by_style": {
+          "phrase": {
+            "n": 8,
+            "accuracy": {
+              "k": 8,
+              "n": 8,
+              "value": 1,
+              "ci95": [
+                0.6756,
+                1
+              ]
+            },
+            "false_reject": {
+              "k": 0,
+              "n": 2,
+              "value": 0,
+              "ci95": [
+                0,
+                0.6576
+              ]
+            },
+            "false_accept": {
+              "k": 0,
+              "n": 6,
+              "value": 0,
+              "ci95": [
+                0,
+                0.3903
+              ]
+            }
+          },
+          "telegraphic": {
+            "n": 8,
+            "accuracy": {
+              "k": 8,
+              "n": 8,
+              "value": 1,
+              "ci95": [
+                0.6756,
+                1
+              ]
+            },
+            "false_reject": {
+              "k": 0,
+              "n": 5,
+              "value": 0,
+              "ci95": [
+                0,
+                0.4345
+              ]
+            },
+            "false_accept": {
+              "k": 0,
+              "n": 3,
+              "value": 0,
+              "ci95": [
+                0,
+                0.5615
+              ]
+            }
+          }
+        },
+        "prediction_sources": {
+          "model": 16
+        }
+      }
+    }
+  }
+}

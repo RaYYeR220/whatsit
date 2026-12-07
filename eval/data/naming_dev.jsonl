@@ -1,0 +1,48 @@
+{"id":"nd0001","target":"dragon","said":"lion","code":"M","gold_label":"semantic","gold_cue":"first_sound","said_origin":"mappd_orthographic","ipa":"laɪən","mappd_production_id":6809}
+{"id":"nd0002","target":"chair","said":"uh","code":"NONE","gold_label":"none","gold_cue":"own_words_hint","said_origin":"no_response_phrase"}
+{"id":"nd0003","target":"goat","said":"hmm I don't know","code":"NONE","gold_label":"none","gold_cue":"own_words_hint","said_origin":"no_response_phrase"}
+{"id":"nd0004","target":"necklace","said":"noksla","code":"N","gold_label":"phonological","gold_cue":"hear_word","said_origin":"mappd_ipa_respelled","ipa":"nɑkslə","mappd_production_id":1292}
+{"id":"nd0005","target":"bone","said":"bone","code":"CORRECT","gold_label":"correct","gold_cue":"confirm","said_origin":"target"}
+{"id":"nd0006","target":"typewriter","said":"the typewriter","code":"CORRECT_NOISY","gold_label":"correct","gold_cue":"confirm","said_origin":"target_noisy","noise":"article_the"}
+{"id":"nd0007","target":"window","said":"dunno","code":"NONE","gold_label":"none","gold_cue":"own_words_hint","said_origin":"no_response_phrase"}
+{"id":"nd0008","target":"strawberries","said":"pears","code":"M","gold_label":"semantic","gold_cue":"first_sound","said_origin":"mappd_orthographic","ipa":"perz","mappd_production_id":2526}
+{"id":"nd0009","target":"clown","said":"joker","code":"S","gold_label":"semantic","gold_cue":"first_sound","said_origin":"mappd_orthographic","ipa":"dʒokər","mappd_production_id":1432}
+{"id":"nd0010","target":"clock","said":"ankle","code":"F","gold_label":"phonological","gold_cue":"hear_word","said_origin":"mappd_orthographic","ipa":"æŋkəl","mappd_production_id":3969}
+{"id":"nd0011","target":"bench","said":"rik","code":"AN","gold_label":"neologism","gold_cue":"own_words_hint","said_origin":"mappd_ipa_respelled","ipa":"rɪk","mappd_production_id":7771}
+{"id":"nd0012","target":"volcano","said":"vawlkanyer","code":"N","gold_label":"phonological","gold_cue":"hear_word","said_origin":"mappd_ipa_respelled","ipa":"vɔlkænjər","mappd_production_id":6415}
+{"id":"nd0013","target":"tree","said":"house","code":"O","gold_label":"unrelated","gold_cue":"own_words_hint","said_origin":"mappd_orthographic","ipa":"haʊs","mappd_production_id":9339}
+{"id":"nd0014","target":"monkey","said":"can't get it","code":"NONE","gold_label":"none","gold_cue":"own_words_hint","said_origin":"no_response_phrase"}
+{"id":"nd0015","target":"anchor","said":"awl","code":"S","gold_label":"semantic","gold_cue":"first_sound","said_origin":"mappd_orthographic","ipa":"aʊ","mappd_production_id":10060}
+{"id":"nd0016","target":"zipper","said":"no no","code":"NONE","gold_label":"none","gold_cue":"own_words_hint","said_origin":"no_response_phrase"}
+{"id":"nd0017","target":"dice","said":"dyes","code":"F","gold_label":"phonological","gold_cue":"hear_word","said_origin":"mappd_orthographic","ipa":"daɪz","mappd_production_id":11207}
+{"id":"nd0018","target":"eskimo","said":"busteeo","code":"N","gold_label":"phonological","gold_cue":"hear_word","said_origin":"mappd_ipa_respelled","ipa":"bʌstio","mappd_production_id":3697}
+{"id":"nd0019","target":"queen","said":"boy","code":"S","gold_label":"semantic","gold_cue":"first_sound","said_origin":"mappd_orthographic","ipa":"bɔɪ","mappd_production_id":11529}
+{"id":"nd0020","target":"binoculars","said":"booker","code":"N","gold_label":"phonological","gold_cue":"hear_word","said_origin":"mappd_ipa_respelled","ipa":"bʊkər","mappd_production_id":7772}
+{"id":"nd0021","target":"chimney","said":"ha","code":"AN","gold_label":"neologism","gold_cue":"own_words_hint","said_origin":"mappd_ipa_respelled","ipa":"hæ","mappd_production_id":10786}
+{"id":"nd0022","target":"fireplace","said":"lights","code":"M","gold_label":"semantic","gold_cue":"first_sound","said_origin":"mappd_orthographic","ipa":"laɪts","mappd_production_id":1994}
+{"id":"nd0023","target":"duck","said":"dove","code":"M","gold_label":"semantic","gold_cue":"first_sound","said_origin":"mappd_orthographic","ipa":"dʌv","mappd_production_id":6855}
+{"id":"nd0024","target":"pineapple","said":"britaneay","code":"AN","gold_label":"neologism","gold_cue":"own_words_hint","said_origin":"mappd_ipa_respelled","ipa":"brɪtænəe","mappd_production_id":7841}
+{"id":"nd0025","target":"fork","said":"finger","code":"F","gold_label":"phonological","gold_cue":"hear_word","said_origin":"mappd_orthographic","ipa":"fɪŋɡər","mappd_production_id":2773}
+{"id":"nd0026","target":"helicopter","said":"heleekop","code":"N","gold_label":"phonological","gold_cue":"hear_word","said_origin":"mappd_ipa_respelled","ipa":"hɛlikɑp","mappd_production_id":11215}
+{"id":"nd0027","target":"apple","said":"isjing","code":"AN","gold_label":"neologism","gold_cue":"own_words_hint","said_origin":"mappd_ipa_respelled","ipa":"aɪsdʒɪŋ","mappd_production_id":11492}
+{"id":"nd0028","target":"anchor","said":"shurch","code":"AN","gold_label":"neologism","gold_cue":"own_words_hint","said_origin":"mappd_ipa_respelled","ipa":"ʃʌrtʃ","mappd_production_id":6371}
+{"id":"nd0029","target":"fish","said":"I can't","code":"NONE","gold_label":"none","gold_cue":"own_words_hint","said_origin":"no_response_phrase"}
+{"id":"nd0030","target":"mustache","said":"beer","code":"O","gold_label":"unrelated","gold_cue":"own_words_hint","said_origin":"mappd_orthographic","ipa":"bir","mappd_production_id":7257}
+{"id":"nd0031","target":"key","said":"keel","code":"F","gold_label":"phonological","gold_cue":"hear_word","said_origin":"mappd_orthographic","ipa":"kil","mappd_production_id":2605}
+{"id":"nd0032","target":"bed","said":"bed","code":"CORRECT","gold_label":"correct","gold_cue":"confirm","said_origin":"target"}
+{"id":"nd0033","target":"anchor","said":"ander","code":"N","gold_label":"phonological","gold_cue":"hear_word","said_origin":"mappd_ipa_respelled","ipa":"ændər","mappd_production_id":4848}
+{"id":"nd0034","target":"owl","said":"Owl.","code":"CORRECT_NOISY","gold_label":"correct","gold_cue":"confirm","said_origin":"target_noisy","noise":"capital_period"}
+{"id":"nd0035","target":"garage","said":"part","code":"O","gold_label":"unrelated","gold_cue":"own_words_hint","said_origin":"mappd_orthographic","ipa":"pɑrt","mappd_production_id":3290}
+{"id":"nd0036","target":"bottle","said":"soda","code":"S","gold_label":"semantic","gold_cue":"first_sound","said_origin":"mappd_orthographic","ipa":"sodə","mappd_production_id":4547}
+{"id":"nd0037","target":"saddle","said":"cowboy","code":"S","gold_label":"semantic","gold_cue":"first_sound","said_origin":"mappd_orthographic","ipa":"kaʊbɔɪ","mappd_production_id":8533}
+{"id":"nd0038","target":"house","said":"woozerster","code":"AN","gold_label":"neologism","gold_cue":"own_words_hint","said_origin":"mappd_ipa_respelled","ipa":"wuzərstər","mappd_production_id":2949}
+{"id":"nd0039","target":"scale","said":"brush","code":"O","gold_label":"unrelated","gold_cue":"own_words_hint","said_origin":"mappd_orthographic","ipa":"brʌʃ","mappd_production_id":211}
+{"id":"nd0040","target":"glass","said":"liar","code":"F","gold_label":"phonological","gold_cue":"hear_word","said_origin":"mappd_orthographic","ipa":"laɪər","mappd_production_id":11592}
+{"id":"nd0041","target":"pillow","said":"watch","code":"O","gold_label":"unrelated","gold_cue":"own_words_hint","said_origin":"mappd_orthographic","ipa":"wɑtʃ","mappd_production_id":684}
+{"id":"nd0042","target":"hose","said":"rope","code":"O","gold_label":"unrelated","gold_cue":"own_words_hint","said_origin":"mappd_orthographic","ipa":"rop","mappd_production_id":120}
+{"id":"nd0043","target":"hair","said":"how","code":"F","gold_label":"phonological","gold_cue":"hear_word","said_origin":"mappd_orthographic","ipa":"haʊ","mappd_production_id":4396}
+{"id":"nd0044","target":"vest","said":"jacket","code":"M","gold_label":"semantic","gold_cue":"first_sound","said_origin":"mappd_orthographic","ipa":"dʒækət","mappd_production_id":659}
+{"id":"nd0045","target":"eye","said":"um eye","code":"CORRECT_NOISY","gold_label":"correct","gold_cue":"confirm","said_origin":"target_noisy","noise":"filler"}
+{"id":"nd0046","target":"eskimo","said":"eskimo","code":"CORRECT","gold_label":"correct","gold_cue":"confirm","said_origin":"target"}
+{"id":"nd0047","target":"strawberries","said":"banana","code":"S","gold_label":"semantic","gold_cue":"first_sound","said_origin":"mappd_orthographic","ipa":"bʌnænə","mappd_production_id":6840}
+{"id":"nd0048","target":"boot","said":"feet","code":"M","gold_label":"semantic","gold_cue":"first_sound","said_origin":"mappd_orthographic","ipa":"fit","mappd_production_id":9319}

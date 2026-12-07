@@ -1,0 +1,10 @@
+{
+  "type": "OBJECT",
+  "properties": {
+    "label": {
+      "type": "STRING",
+      "enum": ["correct", "semantic", "phonological", "neologism", "unrelated", "none"]
+    }
+  },
+  "required": ["label"]
+}

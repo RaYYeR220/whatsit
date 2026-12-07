@@ -1,0 +1,4141 @@
+{
+  "classifier": "baseline_accept_all",
+  "description": "Accepts every feature (the offline behaviour of the feature check).",
+  "available": true,
+  "generated_at": "2026-12-07T02:46:33.856Z",
+  "dataset_sha256": {
+    "naming": "4e2778eb900c73ba1fecd1768a8bd5c182a52b8a07dd610973eb88ae95099f9f",
+    "features": "34cce17eebe9d46165132f33dcb1e73da6424081cf2b9b995f6dd8c0286d15fe"
+  },
+  "naming": null,
+  "features": {
+    "metrics": {
+      "n": 384,
+      "accuracy": {
+        "k": 192,
+        "n": 384,
+        "value": 0.5,
+        "ci95": [
+          0.4502,
+          0.5498
+        ]
+      },
+      "f1_accept": 0.6667,
+      "precision_accept": 0.5,
+      "recall_accept": 1,
+      "false_reject": {
+        "k": 0,
+        "n": 192,
+        "value": 0,
+        "ci95": [
+          0,
+          0.0196
+        ]
+      },
+      "false_accept": {
+        "k": 192,
+        "n": 192,
+        "value": 1,
+        "ci95": [
+          0.9804,
+          1
+        ]
+      },
+      "confusion": {
+        "tp": 192,
+        "fn": 0,
+        "fp": 192,
+        "tn": 0
+      },
+      "by_petal": {
+        "group": {
+          "n": 38,
+          "accuracy": {
+            "k": 19,
+            "n": 38,
+            "value": 0.5,
+            "ci95": [
+              0.3485,
+              0.6515
+            ]
+          },
+          "false_reject": {
+            "k": 0,
+            "n": 19,
+            "value": 0,
+            "ci95": [
+              0,
+              0.1682
+            ]
+          },
+          "false_accept": {
+            "k": 19,
+            "n": 19,
+            "value": 1,
+            "ci95": [
+              0.8318,
+              1
+            ]
+          }
+        },
+        "use": {
+          "n": 112,
+          "accuracy": {
+            "k": 56,
+            "n": 112,
+            "value": 0.5,
+            "ci95": [
+              0.4089,
+              0.5911
+            ]
+          },
+          "false_reject": {
+            "k": 0,
+            "n": 56,
+            "value": 0,
+            "ci95": [
+              0,
+              0.0642
+            ]
+          },
+          "false_accept": {
+            "k": 56,
+            "n": 56,
+            "value": 1,
+            "ci95": [
+              0.9358,
+              1
+            ]
+          }
+        },
+        "action": {
+          "n": 28,
+          "accuracy": {
+            "k": 14,
+            "n": 28,
+            "value": 0.5,
+            "ci95": [
+              0.3263,
+              0.6737
+            ]
+          },
+          "false_reject": {
+            "k": 0,
+            "n": 14,
+            "value": 0,
+            "ci95": [
+              0,
+              0.2153
+            ]
+          },
+          "false_accept": {
+            "k": 14,
+            "n": 14,
+            "value": 1,
+            "ci95": [
+              0.7847,
+              1
+            ]
+          }
+        },
+        "properties": {
+          "n": 132,
+          "accuracy": {
+            "k": 66,
+            "n": 132,
+            "value": 0.5,
+            "ci95": [
+              0.4159,
+              0.5841
+            ]
+          },
+          "false_reject": {
+            "k": 0,
+            "n": 66,
+            "value": 0,
+            "ci95": [
+              0,
+              0.055
+            ]
+          },
+          "false_accept": {
+            "k": 66,
+            "n": 66,
+            "value": 1,
+            "ci95": [
+              0.945,
+              1
+            ]
+          }
+        },
+        "location": {
+          "n": 46,
+          "accuracy": {
+            "k": 23,
+            "n": 46,
+            "value": 0.5,
+            "ci95": [
+              0.3612,
+              0.6388
+            ]
+          },
+          "false_reject": {
+            "k": 0,
+            "n": 23,
+            "value": 0,
+            "ci95": [
+              0,
+              0.1431
+            ]
+          },
+          "false_accept": {
+            "k": 23,
+            "n": 23,
+            "value": 1,
+            "ci95": [
+              0.8569,
+              1
+            ]
+          }
+        },
+        "association": {
+          "n": 28,
+          "accuracy": {
+            "k": 14,
+            "n": 28,
+            "value": 0.5,
+            "ci95": [
+              0.3263,
+              0.6737
+            ]
+          },
+          "false_reject": {
+            "k": 0,
+            "n": 14,
+            "value": 0,
+            "ci95": [
+              0,
+              0.2153
+            ]
+          },
+          "false_accept": {
+            "k": 14,
+            "n": 14,
+            "value": 1,
+            "ci95": [
+              0.7847,
+              1
+            ]
+          }
+        }
+      },
+      "by_style": {
+        "phrase": {
+          "n": 234,
+          "accuracy": {
+            "k": 117,
+            "n": 234,
+            "value": 0.5,
+            "ci95": [
+              0.4365,
+              0.5635
+            ]
+          },
+          "false_reject": {
+            "k": 0,
+            "n": 117,
+            "value": 0,
+            "ci95": [
+              0,
+              0.0318
+            ]
+          },
+          "false_accept": {
+            "k": 117,
+            "n": 117,
+            "value": 1,
+            "ci95": [
+              0.9682,
+              1
+            ]
+          }
+        },
+        "telegraphic": {
+          "n": 150,
+          "accuracy": {
+            "k": 75,
+            "n": 150,
+            "value": 0.5,
+            "ci95": [
+              0.421,
+              0.579
+            ]
+          },
+          "false_reject": {
+            "k": 0,
+            "n": 75,
+            "value": 0,
+            "ci95": [
+              0,
+              0.0487
+            ]
+          },
+          "false_accept": {
+            "k": 75,
+            "n": 75,
+            "value": 1,
+            "ci95": [
+              0.9513,
+              1
+            ]
+          }
+        }
+      },
+      "prediction_sources": {
+        "rule": 384
+      }
+    },
+    "items": [
+      {
+        "id": "f0001",
+        "object": "lamp",
+        "petal": "location",
+        "said": "found on floors",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0002",
+        "object": "stove",
+        "petal": "properties",
+        "said": "elements",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0003",
+        "object": "bowl",
+        "petal": "properties",
+        "said": "round",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0004",
+        "object": "pot",
+        "petal": "location",
+        "said": "lives in Atlantic",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0005",
+        "object": "microwave",
+        "petal": "location",
+        "said": "used outdoors",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0006",
+        "object": "cup",
+        "petal": "use",
+        "said": "used for storing shoes",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0007",
+        "object": "scissors",
+        "petal": "properties",
+        "said": "metal",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0008",
+        "object": "kettle",
+        "petal": "association",
+        "said": "stove tops",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0009",
+        "object": "telephone",
+        "petal": "use",
+        "said": "used for communication",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0010",
+        "object": "pan",
+        "petal": "properties",
+        "said": "round",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0011",
+        "object": "scissors",
+        "petal": "use",
+        "said": "cutting paper",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0012",
+        "object": "mug",
+        "petal": "use",
+        "said": "worn for fighting",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0013",
+        "object": "bowl",
+        "petal": "use",
+        "said": "used for soup",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0014",
+        "object": "sofa",
+        "petal": "properties",
+        "said": "cushions",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0015",
+        "object": "pan",
+        "petal": "use",
+        "said": "pulling",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0016",
+        "object": "plate",
+        "petal": "use",
+        "said": "used for putting food on",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0017",
+        "object": "toaster",
+        "petal": "use",
+        "said": "used for storing bicycles",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0018",
+        "object": "fork",
+        "petal": "use",
+        "said": "eating",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0019",
+        "object": "mug",
+        "petal": "use",
+        "said": "used in sandwiches",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0020",
+        "object": "stove",
+        "petal": "use",
+        "said": "worn on chest",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0021",
+        "object": "fridge",
+        "petal": "properties",
+        "said": "it's large",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0022",
+        "object": "knife",
+        "petal": "location",
+        "said": "found in kitchens",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0023",
+        "object": "bowl",
+        "petal": "properties",
+        "said": "mouth-piece",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0024",
+        "object": "kettle",
+        "petal": "properties",
+        "said": "has decks",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0025",
+        "object": "pillow",
+        "petal": "use",
+        "said": "pillow fights",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0026",
+        "object": "plate",
+        "petal": "properties",
+        "said": "has suction cups",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0027",
+        "object": "kettle",
+        "petal": "use",
+        "said": "used for heating water",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0028",
+        "object": "kettle",
+        "petal": "action",
+        "said": "playing",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0029",
+        "object": "sofa",
+        "petal": "use",
+        "said": "used for light",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0030",
+        "object": "knife",
+        "petal": "group",
+        "said": "a cutlery",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0031",
+        "object": "scissors",
+        "petal": "use",
+        "said": "used for cutting",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0032",
+        "object": "toaster",
+        "petal": "use",
+        "said": "used for cooking",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0033",
+        "object": "sofa",
+        "petal": "use",
+        "said": "used for crimes",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0034",
+        "object": "broom",
+        "petal": "use",
+        "said": "used as a hand",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0035",
+        "object": "broom",
+        "petal": "association",
+        "said": "nuts",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0036",
+        "object": "pan",
+        "petal": "properties",
+        "said": "has a red breast",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0037",
+        "object": "telephone",
+        "petal": "properties",
+        "said": "has a cord",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0038",
+        "object": "bowl",
+        "petal": "use",
+        "said": "used for lying down",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0039",
+        "object": "broom",
+        "petal": "use",
+        "said": "for locking cars",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0040",
+        "object": "fridge",
+        "petal": "properties",
+        "said": "has large wheels",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0041",
+        "object": "cup",
+        "petal": "association",
+        "said": "used on snow",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0042",
+        "object": "pillow",
+        "petal": "properties",
+        "said": "fuzzy or fluffy",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0043",
+        "object": "sofa",
+        "petal": "properties",
+        "said": "has black spots",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0044",
+        "object": "telephone",
+        "petal": "use",
+        "said": "enlarging pictures",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0045",
+        "object": "toaster",
+        "petal": "properties",
+        "said": "made of metal",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0046",
+        "object": "pan",
+        "petal": "association",
+        "said": "used on stove tops",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0047",
+        "object": "knife",
+        "petal": "use",
+        "said": "cutting",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0048",
+        "object": "broom",
+        "petal": "location",
+        "said": "found in closets",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0049",
+        "object": "stove",
+        "petal": "properties",
+        "said": "metal",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0050",
+        "object": "fridge",
+        "petal": "use",
+        "said": "storing food",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0051",
+        "object": "pillow",
+        "petal": "properties",
+        "said": "white",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0052",
+        "object": "cup",
+        "petal": "properties",
+        "said": "handle",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0053",
+        "object": "lamp",
+        "petal": "properties",
+        "said": "2 handles",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0054",
+        "object": "plate",
+        "petal": "location",
+        "said": "floors",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0055",
+        "object": "knife",
+        "petal": "use",
+        "said": "worn over clothes",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0056",
+        "object": "bowl",
+        "petal": "properties",
+        "said": "string",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0057",
+        "object": "knife",
+        "petal": "group",
+        "said": "an animal",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0058",
+        "object": "broom",
+        "petal": "properties",
+        "said": "face",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0059",
+        "object": "spoon",
+        "petal": "location",
+        "said": "found in kitchens",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0060",
+        "object": "lamp",
+        "petal": "action",
+        "said": "it stains",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0061",
+        "object": "sofa",
+        "petal": "use",
+        "said": "sleeping",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0062",
+        "object": "kettle",
+        "petal": "location",
+        "said": "kitchens",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0063",
+        "object": "plate",
+        "petal": "location",
+        "said": "cupboards",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0064",
+        "object": "knife",
+        "petal": "properties",
+        "said": "blade",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0065",
+        "object": "microwave",
+        "petal": "properties",
+        "said": "has doors",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0066",
+        "object": "scissors",
+        "petal": "group",
+        "said": "a carnivore",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0067",
+        "object": "chair",
+        "petal": "action",
+        "said": "does tricks",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0068",
+        "object": "sofa",
+        "petal": "properties",
+        "said": "straw",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0069",
+        "object": "key",
+        "petal": "use",
+        "said": "used for racing",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0070",
+        "object": "pan",
+        "petal": "use",
+        "said": "cooking",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0071",
+        "object": "mug",
+        "petal": "use",
+        "said": "used for drinking",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0072",
+        "object": "sofa",
+        "petal": "location",
+        "said": "dens",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0073",
+        "object": "bowl",
+        "petal": "location",
+        "said": "found in kitchens",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0074",
+        "object": "knife",
+        "petal": "properties",
+        "said": "has long sleeves",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0075",
+        "object": "pot",
+        "petal": "use",
+        "said": "used for cooking",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0076",
+        "object": "spoon",
+        "petal": "properties",
+        "said": "it's silver",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0077",
+        "object": "chair",
+        "petal": "use",
+        "said": "relaxing",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0078",
+        "object": "toaster",
+        "petal": "action",
+        "said": "it is attracted to light",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0079",
+        "object": "fridge",
+        "petal": "location",
+        "said": "found in kitchens",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0080",
+        "object": "broom",
+        "petal": "properties",
+        "said": "has armrests",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0081",
+        "object": "kettle",
+        "petal": "action",
+        "said": "it whistles",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0082",
+        "object": "spoon",
+        "petal": "properties",
+        "said": "made of metal",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0083",
+        "object": "kettle",
+        "petal": "properties",
+        "said": "made of metal",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0084",
+        "object": "spoon",
+        "petal": "properties",
+        "said": "has a mattress",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0085",
+        "object": "telephone",
+        "petal": "properties",
+        "said": "has a red breast",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0086",
+        "object": "chair",
+        "petal": "location",
+        "said": "tables",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0087",
+        "object": "knife",
+        "petal": "group",
+        "said": "a fish",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0088",
+        "object": "microwave",
+        "petal": "properties",
+        "said": "made of graphite",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0089",
+        "object": "bowl",
+        "petal": "properties",
+        "said": "has large wheels",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0090",
+        "object": "plate",
+        "petal": "use",
+        "said": "used for eating",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0091",
+        "object": "toaster",
+        "petal": "properties",
+        "said": "has 6 legs",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0092",
+        "object": "key",
+        "petal": "properties",
+        "said": "made of fur",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0093",
+        "object": "kettle",
+        "petal": "properties",
+        "said": "triangular",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0094",
+        "object": "mug",
+        "petal": "properties",
+        "said": "it's large",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0095",
+        "object": "scissors",
+        "petal": "properties",
+        "said": "4 doors",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0096",
+        "object": "chair",
+        "petal": "group",
+        "said": "a room",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0097",
+        "object": "scissors",
+        "petal": "properties",
+        "said": "sharp",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0098",
+        "object": "key",
+        "petal": "properties",
+        "said": "it's small",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0099",
+        "object": "chair",
+        "petal": "use",
+        "said": "sewing",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0100",
+        "object": "cup",
+        "petal": "location",
+        "said": "found in kitchens",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0101",
+        "object": "kettle",
+        "petal": "action",
+        "said": "produces steam",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0102",
+        "object": "toaster",
+        "petal": "location",
+        "said": "grows in oceans",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0103",
+        "object": "lamp",
+        "petal": "properties",
+        "said": "has long sleeves",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0104",
+        "object": "knife",
+        "petal": "association",
+        "said": "used with forks",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0105",
+        "object": "microwave",
+        "petal": "use",
+        "said": "used for cooking fast",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0106",
+        "object": "spoon",
+        "petal": "properties",
+        "said": "has cuffs",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0107",
+        "object": "knife",
+        "petal": "location",
+        "said": "used on oceans",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0108",
+        "object": "kettle",
+        "petal": "group",
+        "said": "an appliance",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0109",
+        "object": "lamp",
+        "petal": "use",
+        "said": "used for grooming",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0110",
+        "object": "kettle",
+        "petal": "location",
+        "said": "walls",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0111",
+        "object": "toaster",
+        "petal": "properties",
+        "said": "plug",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0112",
+        "object": "toaster",
+        "petal": "use",
+        "said": "weddings",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0113",
+        "object": "chair",
+        "petal": "properties",
+        "said": "legs",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0114",
+        "object": "plate",
+        "petal": "properties",
+        "said": "it's round",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0115",
+        "object": "chair",
+        "petal": "use",
+        "said": "heating food",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0116",
+        "object": "bowl",
+        "petal": "use",
+        "said": "used for eating",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0117",
+        "object": "telephone",
+        "petal": "properties",
+        "said": "has green skin",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0118",
+        "object": "kettle",
+        "petal": "use",
+        "said": "used for boiling water",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0119",
+        "object": "pot",
+        "petal": "group",
+        "said": "a carnivore",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0120",
+        "object": "broom",
+        "petal": "properties",
+        "said": "it's muddy",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0121",
+        "object": "chair",
+        "petal": "properties",
+        "said": "bristles",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0122",
+        "object": "lamp",
+        "petal": "action",
+        "said": "hangs from the ceiling",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0123",
+        "object": "plate",
+        "petal": "use",
+        "said": "food",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0124",
+        "object": "fridge",
+        "petal": "properties",
+        "said": "has doors",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0125",
+        "object": "pillow",
+        "petal": "properties",
+        "said": "it's knee high",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0126",
+        "object": "key",
+        "petal": "use",
+        "said": "locking doors",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0127",
+        "object": "microwave",
+        "petal": "group",
+        "said": "an appliance",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0128",
+        "object": "microwave",
+        "petal": "use",
+        "said": "used for worshipping",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0129",
+        "object": "bowl",
+        "petal": "use",
+        "said": "used for aerating soil",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0130",
+        "object": "broom",
+        "petal": "properties",
+        "said": "has bristles",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0131",
+        "object": "lamp",
+        "petal": "group",
+        "said": "an animal",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0132",
+        "object": "microwave",
+        "petal": "use",
+        "said": "used for poking",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0133",
+        "object": "bowl",
+        "petal": "properties",
+        "said": "curved",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0134",
+        "object": "broom",
+        "petal": "location",
+        "said": "found in bathtubs",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0135",
+        "object": "telephone",
+        "petal": "use",
+        "said": "used for talking",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0136",
+        "object": "lamp",
+        "petal": "properties",
+        "said": "message",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0137",
+        "object": "mug",
+        "petal": "properties",
+        "said": "made of ceramic",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0138",
+        "object": "pillow",
+        "petal": "association",
+        "said": "for musicians",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0139",
+        "object": "toaster",
+        "petal": "action",
+        "said": "it pops up",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0140",
+        "object": "toaster",
+        "petal": "properties",
+        "said": "made of suede",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0141",
+        "object": "key",
+        "petal": "use",
+        "said": "killed for fur",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0142",
+        "object": "cup",
+        "petal": "use",
+        "said": "used for holding liquids",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0143",
+        "object": "fork",
+        "petal": "association",
+        "said": "spoons",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0144",
+        "object": "pillow",
+        "petal": "properties",
+        "said": "prickly",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0145",
+        "object": "fork",
+        "petal": "properties",
+        "said": "has many legs",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0146",
+        "object": "mug",
+        "petal": "use",
+        "said": "wood",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0147",
+        "object": "pillow",
+        "petal": "location",
+        "said": "found on beds",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0148",
+        "object": "stove",
+        "petal": "properties",
+        "said": "laces",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0149",
+        "object": "stove",
+        "petal": "location",
+        "said": "grows on the ground",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0150",
+        "object": "pillow",
+        "petal": "association",
+        "said": "has a pillow case",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0151",
+        "object": "plate",
+        "petal": "action",
+        "said": "puts holes in trees",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0152",
+        "object": "key",
+        "petal": "use",
+        "said": "used for locks",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0153",
+        "object": "fork",
+        "petal": "association",
+        "said": "2 bedrooms",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0154",
+        "object": "microwave",
+        "petal": "location",
+        "said": "kitchens",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0155",
+        "object": "kettle",
+        "petal": "properties",
+        "said": "made with flour",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0156",
+        "object": "lamp",
+        "petal": "action",
+        "said": "it's trapped",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0157",
+        "object": "fridge",
+        "petal": "use",
+        "said": "weddings",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0158",
+        "object": "mug",
+        "petal": "group",
+        "said": "a container",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0159",
+        "object": "chair",
+        "petal": "location",
+        "said": "dirt",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0160",
+        "object": "bowl",
+        "petal": "use",
+        "said": "worn for covering legs",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0161",
+        "object": "stove",
+        "petal": "properties",
+        "said": "hot",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0162",
+        "object": "sofa",
+        "petal": "location",
+        "said": "grows in oceans",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0163",
+        "object": "pot",
+        "petal": "properties",
+        "said": "has a handle",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0164",
+        "object": "spoon",
+        "petal": "use",
+        "said": "stirring",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0165",
+        "object": "plate",
+        "petal": "location",
+        "said": "tables",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0166",
+        "object": "lamp",
+        "petal": "use",
+        "said": "used for making light",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0167",
+        "object": "pot",
+        "petal": "properties",
+        "said": "metal",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0168",
+        "object": "knife",
+        "petal": "group",
+        "said": "a weapon",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0169",
+        "object": "scissors",
+        "petal": "use",
+        "said": "used for telling time",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0170",
+        "object": "mug",
+        "petal": "properties",
+        "said": "has cushions",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0171",
+        "object": "scissors",
+        "petal": "properties",
+        "said": "shag",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0172",
+        "object": "chair",
+        "petal": "association",
+        "said": "has clergy",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0173",
+        "object": "plate",
+        "petal": "use",
+        "said": "walking along",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0174",
+        "object": "pillow",
+        "petal": "properties",
+        "said": "it's soft",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0175",
+        "object": "mug",
+        "petal": "use",
+        "said": "coffee",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0176",
+        "object": "sofa",
+        "petal": "properties",
+        "said": "has legs",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0177",
+        "object": "spoon",
+        "petal": "properties",
+        "said": "has an end",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0178",
+        "object": "toaster",
+        "petal": "action",
+        "said": "it gets hot",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0179",
+        "object": "cup",
+        "petal": "use",
+        "said": "used for keeping time",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0180",
+        "object": "broom",
+        "petal": "use",
+        "said": "used for cleaning",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0181",
+        "object": "cup",
+        "petal": "properties",
+        "said": "glass",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0182",
+        "object": "knife",
+        "petal": "properties",
+        "said": "has a handle",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0183",
+        "object": "fridge",
+        "petal": "group",
+        "said": "animal",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0184",
+        "object": "mug",
+        "petal": "group",
+        "said": "a carnivore",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0185",
+        "object": "sofa",
+        "petal": "association",
+        "said": "pillows",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0186",
+        "object": "cup",
+        "petal": "location",
+        "said": "lives in warm climates",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0187",
+        "object": "sofa",
+        "petal": "use",
+        "said": "playing cassettes",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0188",
+        "object": "mug",
+        "petal": "properties",
+        "said": "has a crust",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0189",
+        "object": "telephone",
+        "petal": "action",
+        "said": "it rings",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0190",
+        "object": "telephone",
+        "petal": "use",
+        "said": "worn over pajamas",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0191",
+        "object": "pillow",
+        "petal": "use",
+        "said": "plumbing",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0192",
+        "object": "kettle",
+        "petal": "use",
+        "said": "used for storing tools",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0193",
+        "object": "key",
+        "petal": "use",
+        "said": "covering body",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0194",
+        "object": "sofa",
+        "petal": "action",
+        "said": "it flies in the wind",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0195",
+        "object": "fridge",
+        "petal": "properties",
+        "said": "has large eyes",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0196",
+        "object": "microwave",
+        "petal": "use",
+        "said": "used for heating food",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0197",
+        "object": "fork",
+        "petal": "properties",
+        "said": "bulbs",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0198",
+        "object": "pan",
+        "petal": "properties",
+        "said": "has a hard shell",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0199",
+        "object": "kettle",
+        "petal": "action",
+        "said": "for folding or unfolding",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0200",
+        "object": "mug",
+        "petal": "properties",
+        "said": "handle",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0201",
+        "object": "microwave",
+        "petal": "group",
+        "said": "oven",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0202",
+        "object": "kettle",
+        "petal": "use",
+        "said": "eaten in pasta",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0203",
+        "object": "toaster",
+        "petal": "group",
+        "said": "appliance",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0204",
+        "object": "stove",
+        "petal": "properties",
+        "said": "fangs",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0205",
+        "object": "bowl",
+        "petal": "properties",
+        "said": "made of plastic",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0206",
+        "object": "kettle",
+        "petal": "association",
+        "said": "suspenders",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0207",
+        "object": "broom",
+        "petal": "use",
+        "said": "used for mixing",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0208",
+        "object": "lamp",
+        "petal": "location",
+        "said": "grows in Florida",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0209",
+        "object": "spoon",
+        "petal": "group",
+        "said": "a utensil",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0210",
+        "object": "sofa",
+        "petal": "properties",
+        "said": "it's soft",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0211",
+        "object": "fridge",
+        "petal": "use",
+        "said": "worn for bathing",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0212",
+        "object": "toaster",
+        "petal": "group",
+        "said": "award",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0213",
+        "object": "chair",
+        "petal": "association",
+        "said": "used with tables",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0214",
+        "object": "chair",
+        "petal": "properties",
+        "said": "made of wood",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0215",
+        "object": "pan",
+        "petal": "use",
+        "said": "worn for covering legs",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0216",
+        "object": "spoon",
+        "petal": "use",
+        "said": "worn over shoulder",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0217",
+        "object": "cup",
+        "petal": "use",
+        "said": "used for drinking",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0218",
+        "object": "stove",
+        "petal": "use",
+        "said": "used for insulation",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0219",
+        "object": "plate",
+        "petal": "use",
+        "said": "used for entering",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0220",
+        "object": "scissors",
+        "petal": "properties",
+        "said": "has 2 blades",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0221",
+        "object": "microwave",
+        "petal": "action",
+        "said": "it produces deep sounds",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0222",
+        "object": "lamp",
+        "petal": "action",
+        "said": "for hanging",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0223",
+        "object": "microwave",
+        "petal": "properties",
+        "said": "finish signal",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0224",
+        "object": "knife",
+        "petal": "use",
+        "said": "eaten as popcorn",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0225",
+        "object": "key",
+        "petal": "properties",
+        "said": "cuffs",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0226",
+        "object": "telephone",
+        "petal": "properties",
+        "said": "receiver",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0227",
+        "object": "pan",
+        "petal": "use",
+        "said": "used for frying",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0228",
+        "object": "key",
+        "petal": "location",
+        "said": "found on chains",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0229",
+        "object": "knife",
+        "petal": "properties",
+        "said": "sharp",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0230",
+        "object": "microwave",
+        "petal": "action",
+        "said": "it produces radiation",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0231",
+        "object": "pillow",
+        "petal": "properties",
+        "said": "fiberglass",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0232",
+        "object": "plate",
+        "petal": "use",
+        "said": "used for science",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0233",
+        "object": "cup",
+        "petal": "properties",
+        "said": "china",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0234",
+        "object": "sofa",
+        "petal": "location",
+        "said": "living rooms",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0235",
+        "object": "fridge",
+        "petal": "location",
+        "said": "lives in grass",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0236",
+        "object": "cup",
+        "petal": "use",
+        "said": "used for good eyesight",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0237",
+        "object": "plate",
+        "petal": "properties",
+        "said": "has a thumb",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0238",
+        "object": "fridge",
+        "petal": "use",
+        "said": "storage",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0239",
+        "object": "pot",
+        "petal": "group",
+        "said": "a utensil",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0240",
+        "object": "pot",
+        "petal": "properties",
+        "said": "thin or spaghetti straps",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0241",
+        "object": "lamp",
+        "petal": "properties",
+        "said": "has a switch",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0242",
+        "object": "pot",
+        "petal": "use",
+        "said": "used for playing with dogs",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0243",
+        "object": "fork",
+        "petal": "properties",
+        "said": "made of silver",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0244",
+        "object": "cup",
+        "petal": "group",
+        "said": "a dish",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0245",
+        "object": "pan",
+        "petal": "properties",
+        "said": "made of metal",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0246",
+        "object": "lamp",
+        "petal": "location",
+        "said": "lives on cats",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0247",
+        "object": "lamp",
+        "petal": "action",
+        "said": "it does tricks",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0248",
+        "object": "bowl",
+        "petal": "use",
+        "said": "used for food",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0249",
+        "object": "sofa",
+        "petal": "location",
+        "said": "animals",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0250",
+        "object": "spoon",
+        "petal": "properties",
+        "said": "has a nozzle",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0251",
+        "object": "fridge",
+        "petal": "group",
+        "said": "appliance",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0252",
+        "object": "fridge",
+        "petal": "properties",
+        "said": "it's white",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0253",
+        "object": "microwave",
+        "petal": "properties",
+        "said": "made with sugar",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0254",
+        "object": "chair",
+        "petal": "properties",
+        "said": "4 legs",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0255",
+        "object": "pan",
+        "petal": "properties",
+        "said": "green skin",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0256",
+        "object": "stove",
+        "petal": "group",
+        "said": "an appliance",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0257",
+        "object": "stove",
+        "petal": "use",
+        "said": "house",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0258",
+        "object": "scissors",
+        "petal": "use",
+        "said": "listening",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0259",
+        "object": "kettle",
+        "petal": "properties",
+        "said": "handle",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0260",
+        "object": "toaster",
+        "petal": "properties",
+        "said": "has elements",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0261",
+        "object": "toaster",
+        "petal": "properties",
+        "said": "smooth skin",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0262",
+        "object": "kettle",
+        "petal": "action",
+        "said": "it gets hot",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0263",
+        "object": "fork",
+        "petal": "group",
+        "said": "musical instrument",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0264",
+        "object": "mug",
+        "petal": "use",
+        "said": "used for hot chocolate",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0265",
+        "object": "cup",
+        "petal": "use",
+        "said": "used for coffee",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0266",
+        "object": "mug",
+        "petal": "properties",
+        "said": "brakes",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0267",
+        "object": "kettle",
+        "petal": "action",
+        "said": "it eats leaves",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0268",
+        "object": "broom",
+        "petal": "association",
+        "said": "witches",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0269",
+        "object": "fork",
+        "petal": "properties",
+        "said": "made of metal",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0270",
+        "object": "sofa",
+        "petal": "action",
+        "said": "for sitting on",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0271",
+        "object": "pillow",
+        "petal": "use",
+        "said": "used for birds",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0272",
+        "object": "telephone",
+        "petal": "association",
+        "said": "Alexander Graham Bell",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0273",
+        "object": "spoon",
+        "petal": "association",
+        "said": "babies",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0274",
+        "object": "key",
+        "petal": "properties",
+        "said": "it's lacy",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0275",
+        "object": "spoon",
+        "petal": "association",
+        "said": "taps",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0276",
+        "object": "knife",
+        "petal": "use",
+        "said": "used for killing",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0277",
+        "object": "chair",
+        "petal": "use",
+        "said": "rocking",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0278",
+        "object": "stove",
+        "petal": "action",
+        "said": "it produces heat",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0279",
+        "object": "pan",
+        "petal": "location",
+        "said": "kitchens",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0280",
+        "object": "plate",
+        "petal": "properties",
+        "said": "ceramic",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0281",
+        "object": "plate",
+        "petal": "properties",
+        "said": "made of china",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0282",
+        "object": "broom",
+        "petal": "properties",
+        "said": "has a handle",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0283",
+        "object": "pot",
+        "petal": "association",
+        "said": "used on animals",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0284",
+        "object": "plate",
+        "petal": "action",
+        "said": "needs washing",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0285",
+        "object": "spoon",
+        "petal": "use",
+        "said": "eating",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0286",
+        "object": "key",
+        "petal": "location",
+        "said": "lives in mountains",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0287",
+        "object": "pot",
+        "petal": "location",
+        "said": "found in kitchens",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0288",
+        "object": "telephone",
+        "petal": "properties",
+        "said": "thick",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0289",
+        "object": "lamp",
+        "petal": "location",
+        "said": "found on tables",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0290",
+        "object": "toaster",
+        "petal": "use",
+        "said": "cooking bread",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0291",
+        "object": "sofa",
+        "petal": "association",
+        "said": "morning",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0292",
+        "object": "plate",
+        "petal": "location",
+        "said": "gardens",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0293",
+        "object": "telephone",
+        "petal": "use",
+        "said": "used for weeding",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0294",
+        "object": "sofa",
+        "petal": "properties",
+        "said": "has sliding doors",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0295",
+        "object": "telephone",
+        "petal": "properties",
+        "said": "has buttons",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0296",
+        "object": "sofa",
+        "petal": "group",
+        "said": "bird",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0297",
+        "object": "telephone",
+        "petal": "location",
+        "said": "found beside salt",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0298",
+        "object": "telephone",
+        "petal": "location",
+        "said": "found in houses",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0299",
+        "object": "bowl",
+        "petal": "location",
+        "said": "found in forests",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0300",
+        "object": "plate",
+        "petal": "location",
+        "said": "found in kitchens",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0301",
+        "object": "spoon",
+        "petal": "use",
+        "said": "used for eating soup",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0302",
+        "object": "fork",
+        "petal": "group",
+        "said": "utensil",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0303",
+        "object": "fork",
+        "petal": "association",
+        "said": "knives",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0304",
+        "object": "fridge",
+        "petal": "properties",
+        "said": "made of lead",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0305",
+        "object": "cup",
+        "petal": "association",
+        "said": "used with saucers",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0306",
+        "object": "scissors",
+        "petal": "properties",
+        "said": "has soles",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0307",
+        "object": "fork",
+        "petal": "properties",
+        "said": "prongs",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0308",
+        "object": "plate",
+        "petal": "group",
+        "said": "dish",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0309",
+        "object": "knife",
+        "petal": "association",
+        "said": "butchers",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0310",
+        "object": "knife",
+        "petal": "association",
+        "said": "hot air balloons",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0311",
+        "object": "spoon",
+        "petal": "use",
+        "said": "trucking",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0312",
+        "object": "scissors",
+        "petal": "group",
+        "said": "a tool",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0313",
+        "object": "pot",
+        "petal": "properties",
+        "said": "has tentacles",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0314",
+        "object": "chair",
+        "petal": "properties",
+        "said": "has taps",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0315",
+        "object": "toaster",
+        "petal": "use",
+        "said": "burning bread",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0316",
+        "object": "key",
+        "petal": "properties",
+        "said": "ridges",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0317",
+        "object": "pillow",
+        "petal": "use",
+        "said": "resting head",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0318",
+        "object": "telephone",
+        "petal": "association",
+        "said": "eaten by fish",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0319",
+        "object": "kettle",
+        "petal": "use",
+        "said": "making tea",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0320",
+        "object": "pillow",
+        "petal": "use",
+        "said": "used for sleeping",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0321",
+        "object": "plate",
+        "petal": "properties",
+        "said": "cushions",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0322",
+        "object": "sofa",
+        "petal": "use",
+        "said": "used for watching television",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0323",
+        "object": "spoon",
+        "petal": "group",
+        "said": "a mammal",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0324",
+        "object": "lamp",
+        "petal": "action",
+        "said": "it produces heat",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0325",
+        "object": "stove",
+        "petal": "use",
+        "said": "cooking",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0326",
+        "object": "pot",
+        "petal": "properties",
+        "said": "made of nylon",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0327",
+        "object": "broom",
+        "petal": "use",
+        "said": "used for sweeping",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0328",
+        "object": "key",
+        "petal": "properties",
+        "said": "made of metal",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0329",
+        "object": "knife",
+        "petal": "properties",
+        "said": "box spring",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0330",
+        "object": "knife",
+        "petal": "group",
+        "said": "clothing",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0331",
+        "object": "pan",
+        "petal": "association",
+        "said": "eaten by birds",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0332",
+        "object": "fork",
+        "petal": "use",
+        "said": "games",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0333",
+        "object": "lamp",
+        "petal": "properties",
+        "said": "shade",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0334",
+        "object": "knife",
+        "petal": "association",
+        "said": "has graffiti",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0335",
+        "object": "knife",
+        "petal": "group",
+        "said": "a utensil",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0336",
+        "object": "chair",
+        "petal": "group",
+        "said": "furniture",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0337",
+        "object": "toaster",
+        "petal": "use",
+        "said": "coats",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0338",
+        "object": "microwave",
+        "petal": "use",
+        "said": "used for learning",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0339",
+        "object": "cup",
+        "petal": "properties",
+        "said": "prickly",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0340",
+        "object": "chair",
+        "petal": "action",
+        "said": "sitting on",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0341",
+        "object": "toaster",
+        "petal": "action",
+        "said": "requires vacuuming",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0342",
+        "object": "knife",
+        "petal": "properties",
+        "said": "cuffs",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0343",
+        "object": "kettle",
+        "petal": "group",
+        "said": "a vegetable",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0344",
+        "object": "fork",
+        "petal": "properties",
+        "said": "it's leafy",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0345",
+        "object": "microwave",
+        "petal": "use",
+        "said": "used for cooking",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0346",
+        "object": "microwave",
+        "petal": "properties",
+        "said": "it's box shaped",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0347",
+        "object": "sofa",
+        "petal": "use",
+        "said": "used for lying down",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0348",
+        "object": "pillow",
+        "petal": "location",
+        "said": "lives in dirty places",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0349",
+        "object": "lamp",
+        "petal": "group",
+        "said": "furniture",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0350",
+        "object": "microwave",
+        "petal": "group",
+        "said": "clothing",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0351",
+        "object": "pot",
+        "petal": "association",
+        "said": "used on stove tops",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0352",
+        "object": "sofa",
+        "petal": "group",
+        "said": "furniture",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0353",
+        "object": "plate",
+        "petal": "group",
+        "said": "animal",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0354",
+        "object": "key",
+        "petal": "use",
+        "said": "for locking cars",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0355",
+        "object": "chair",
+        "petal": "properties",
+        "said": "vodka and orange juice",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0356",
+        "object": "fridge",
+        "petal": "use",
+        "said": "used for cooling food",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0357",
+        "object": "lamp",
+        "petal": "properties",
+        "said": "lightbulbs",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0358",
+        "object": "cup",
+        "petal": "properties",
+        "said": "slide valve",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0359",
+        "object": "telephone",
+        "petal": "use",
+        "said": "calling people",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0360",
+        "object": "microwave",
+        "petal": "group",
+        "said": "animal",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0361",
+        "object": "plate",
+        "petal": "location",
+        "said": "lives in sewers",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0362",
+        "object": "fork",
+        "petal": "association",
+        "said": "hot air balloons",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0363",
+        "object": "spoon",
+        "petal": "use",
+        "said": "worn on the head",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0364",
+        "object": "stove",
+        "petal": "action",
+        "said": "it's caught in nets",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0365",
+        "object": "pot",
+        "petal": "properties",
+        "said": "has a lid",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0366",
+        "object": "stove",
+        "petal": "use",
+        "said": "used for baking",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0367",
+        "object": "spoon",
+        "petal": "location",
+        "said": "lives in a nest",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0368",
+        "object": "stove",
+        "petal": "properties",
+        "said": "runs",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0369",
+        "object": "cup",
+        "petal": "properties",
+        "said": "stinger",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0370",
+        "object": "stove",
+        "petal": "use",
+        "said": "used for heating",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0371",
+        "object": "cup",
+        "petal": "group",
+        "said": "a mammal",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0372",
+        "object": "broom",
+        "petal": "properties",
+        "said": "long",
+        "style": "telegraphic",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0373",
+        "object": "pan",
+        "petal": "properties",
+        "said": "has a handle",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0374",
+        "object": "stove",
+        "petal": "location",
+        "said": "found in kitchens",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0375",
+        "object": "toaster",
+        "petal": "location",
+        "said": "found in kitchens",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0376",
+        "object": "kettle",
+        "petal": "use",
+        "said": "garnish",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0377",
+        "object": "kettle",
+        "petal": "properties",
+        "said": "has a spout",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0378",
+        "object": "stove",
+        "petal": "group",
+        "said": "a carnivore",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0379",
+        "object": "broom",
+        "petal": "use",
+        "said": "used on floors",
+        "style": "phrase",
+        "gold_fits": true,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0380",
+        "object": "pillow",
+        "petal": "use",
+        "said": "browning bread",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0381",
+        "object": "microwave",
+        "petal": "properties",
+        "said": "has a stripe",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0382",
+        "object": "fridge",
+        "petal": "use",
+        "said": "restraining",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0383",
+        "object": "pan",
+        "petal": "location",
+        "said": "lowest floor",
+        "style": "telegraphic",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      },
+      {
+        "id": "f0384",
+        "object": "telephone",
+        "petal": "action",
+        "said": "eaten by chopping",
+        "style": "phrase",
+        "gold_fits": false,
+        "pred_fits": true,
+        "source": "rule"
+      }
+    ]
+  }
+}

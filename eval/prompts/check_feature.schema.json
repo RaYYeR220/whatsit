@@ -1,0 +1,7 @@
+{
+  "type": "OBJECT",
+  "properties": {
+    "fits": { "type": "BOOLEAN" }
+  },
+  "required": ["fits"]
+}
