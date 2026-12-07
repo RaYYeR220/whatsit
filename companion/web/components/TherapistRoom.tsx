@@ -93,7 +93,23 @@ export function TherapistRoom() {
         return { ...prev, attempts: [{ ...attempt, fresh: true }, ...prev.attempts].slice(0, MAX_LISTED) };
       });
     },
-    targets: (targets) => setRoom((prev) => (prev ? withTargets(prev, targets) : prev)),
+    // The broadcast is only a nudge: anyone holding the public key can send one, so the
+    // words shown always come from the targets table, which only the server can write.
+    targets: (signal) => {
+      const day = typeof signal?.day === "string" && /^\d{4}-\d{2}-\d{2}$/.test(signal.day) ? signal.day : null;
+      if (!day) return;
+      void supabase()
+        .from("targets")
+        .select("day, words, updated_by")
+        .eq("home_id", HOME_ID)
+        .eq("day", day)
+        .maybeSingle()
+        .then(({ data }) => {
+          if (!data) return;
+          const saved = { day: data.day, words: data.words, by: data.updated_by };
+          setRoom((prev) => (prev ? withTargets(prev, saved) : prev));
+        });
+    },
   });
 
   const session = room ? sessionOf(room) : null;
