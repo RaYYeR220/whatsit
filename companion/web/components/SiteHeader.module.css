@@ -1,0 +1,80 @@
+.header {
+  border-bottom: 1px solid var(--line);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  height: 72px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--serif);
+  font-size: 30px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+/* The dot that grows on an object in the Lens. */
+.mark {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--amber);
+  transform: translateY(1px);
+}
+
+.home {
+  padding-left: 20px;
+  border-left: 1px solid var(--line);
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--ink-quiet);
+}
+
+.nav {
+  margin-left: auto;
+  display: flex;
+  gap: 32px;
+}
+
+.link {
+  position: relative;
+  padding: 6px 0;
+  font-size: 15px;
+  color: var(--ink-soft);
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.link:hover {
+  color: var(--ink);
+}
+
+.link[aria-current="page"] {
+  color: var(--ink);
+}
+
+.link[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: var(--amber);
+}
+
+@media (max-width: 640px) {
+  .home {
+    display: none;
+  }
+
+  .nav {
+    gap: 20px;
+  }
+}

@@ -1,0 +1,19 @@
+.main {
+  flex: 1;
+  padding: 48px 0 96px;
+}
+
+.footer {
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--ink-quiet);
+}
+
+.footerInner {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding-top: 24px;
+  padding-bottom: 32px;
+}

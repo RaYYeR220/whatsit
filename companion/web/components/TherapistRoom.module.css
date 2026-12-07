@@ -1,0 +1,264 @@
+/* ---------- Today's words ---------- */
+
+.hero {
+  padding-bottom: 48px;
+}
+
+.heroTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.title {
+  margin-top: 20px;
+  font-size: clamp(56px, 6.5vw, 88px);
+  letter-spacing: -0.02em;
+}
+
+.lede {
+  margin-top: 16px;
+  max-width: 640px;
+  font-size: 18px;
+  color: var(--ink-soft);
+}
+
+.notice {
+  margin-top: 12px;
+  font-size: 14px;
+  color: var(--amber-ink);
+}
+
+.words {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0 32px;
+  margin: 40px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.word {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 120px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line-strong);
+}
+
+.word[data-found="true"] {
+  border-top-color: var(--amber);
+}
+
+.word[data-placeholder] {
+  border-top-color: var(--line);
+}
+
+.wordName {
+  font-family: var(--serif);
+  font-size: 48px;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.wordResult {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 15px;
+  color: var(--ink-soft);
+}
+
+.word[data-found="true"] .wordResult {
+  color: var(--ink);
+}
+
+.foundDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--amber);
+}
+
+.wordMeta {
+  font-size: 13px;
+  color: var(--ink-quiet);
+}
+
+/* ---------- Two columns ---------- */
+
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 420px;
+  gap: 64px;
+  padding-top: 48px;
+  border-top: 1px solid var(--line);
+}
+
+.sectionHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 16px;
+}
+
+.sectionHead h2 {
+  font-size: 40px;
+}
+
+.sectionNote {
+  font-size: 14px;
+  color: var(--ink-quiet);
+}
+
+.empty {
+  padding: 40px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-soft);
+}
+
+/* ---------- Attempts ---------- */
+
+.attemptList {
+  margin: 0 -12px;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.attempt {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1.1fr) minmax(0, 1.3fr) 128px 168px;
+  align-items: center;
+  gap: 16px;
+  min-height: 64px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.attempt[data-fresh="true"] {
+  animation: arrive 2.4s ease-out;
+}
+
+@keyframes arrive {
+  0% {
+    background: var(--amber-wash);
+    transform: translateY(-6px);
+    opacity: 0;
+  }
+  12% {
+    transform: none;
+    opacity: 1;
+  }
+  100% {
+    background: transparent;
+  }
+}
+
+.attemptTime {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--ink-quiet);
+}
+
+.attemptWord {
+  font-family: var(--serif);
+  font-size: 26px;
+  line-height: 1.1;
+}
+
+.attemptSaid {
+  font-size: 15px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.attemptSaid q {
+  quotes: "\201C" "\201D";
+}
+
+.quiet {
+  color: var(--ink-quiet);
+}
+
+.kind {
+  justify-self: start;
+  padding: 3px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.kind[data-named="true"] {
+  border-color: transparent;
+  background: var(--amber-wash);
+  color: var(--amber-ink);
+}
+
+.help {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.meter {
+  display: inline-flex;
+  gap: 3px;
+}
+
+.meter span {
+  width: 10px;
+  height: 4px;
+  border-radius: 1px;
+  background: var(--line);
+}
+
+.meter span[data-on="true"] {
+  background: var(--ink-soft);
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  margin: 20px 0 0;
+  font-size: 13px;
+  color: var(--ink-quiet);
+}
+
+.legend div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.legend dd {
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .attempt {
+    grid-template-columns: 48px 1fr 1fr;
+    row-gap: 6px;
+  }
+
+  .kind,
+  .help {
+    grid-column: 2 / -1;
+  }
+}
