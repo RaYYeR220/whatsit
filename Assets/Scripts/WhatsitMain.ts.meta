@@ -1,0 +1,110 @@
+- !<AssetImportMetadata/5b380c4b-c999-4499-9ee6-5b961e06e342>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 21223053-164f-470d-a5ef-d704dfcae1bf
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 21223053-164f-470d-a5ef-d704dfcae1bf
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> d4b6650e-fde5-4c9c-a0a9-53f23de83507
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/d4b6650e-fde5-4c9c-a0a9-53f23de83507>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 6ae543df-975b-421c-9934-459d82fba95c
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    actionBarUI: false
+    audio: false
+    dayProgressUI: false
+    edgeArrowDelaySeconds: false
+    edgeArrowUI: false
+    foundLabelBigSeconds: false
+    foundWordsUI: false
+    gazeDwell: false
+    helpChoicesUI: false
+    hintAiTimeoutSeconds: false
+    internetModule: false
+    nameCardUI: false
+    petalWheelUI: false
+    petalsBeforeName: false
+    sessionEndSeconds: false
+    sessionEndUI: false
+    setupPanelUI: false
+    speechInput: false
+    tagWordPickerUI: false
+    targetDotsUI: false
+    targets: false
+    trayDistanceCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - internetModule: !<reference.InternetModule> 00000000-0000-0000-0000-000000000000
+      targetDotsUI: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      petalWheelUI: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      nameCardUI: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      actionBarUI: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      helpChoicesUI: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      foundWordsUI: !<MappingBased.AssignableType_6> 00000000-0000-0000-0000-000000000000
+      dayProgressUI: !<MappingBased.AssignableType_7> 00000000-0000-0000-0000-000000000000
+      sessionEndUI: !<MappingBased.AssignableType_8> 00000000-0000-0000-0000-000000000000
+      edgeArrowUI: !<MappingBased.AssignableType_9> 00000000-0000-0000-0000-000000000000
+      setupPanelUI: !<MappingBased.AssignableType_10> 00000000-0000-0000-0000-000000000000
+      tagWordPickerUI: !<MappingBased.AssignableType_11> 00000000-0000-0000-0000-000000000000
+      speechInput: !<MappingBased.AssignableType_12> 00000000-0000-0000-0000-000000000000
+      gazeDwell: !<MappingBased.AssignableType_13> 00000000-0000-0000-0000-000000000000
+      targets: !<MappingBased.AssignableType_14> 00000000-0000-0000-0000-000000000000
+      audio: !<MappingBased.AssignableType_15> 00000000-0000-0000-0000-000000000000
+      petalsBeforeName: !<float> 2.000000
+      hintAiTimeoutSeconds: !<float> 3.000000
+      foundLabelBigSeconds: !<float> 3.000000
+      sessionEndSeconds: !<float> 4.000000
+      edgeArrowDelaySeconds: 1.500000
+      trayDistanceCm: !<float> 75.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input Asset.InternetModule internetModule {"hint":"InternetModule asset for the therapist room link and the backend"}'
+    - // @input AssignableType_1 targetDotsUI
+    - // @input AssignableType_2 petalWheelUI
+    - // @input AssignableType_3 nameCardUI
+    - // @input AssignableType_4 actionBarUI
+    - // @input AssignableType_5 helpChoicesUI
+    - // @input AssignableType_6 foundWordsUI
+    - // @input AssignableType_7 dayProgressUI
+    - // @input AssignableType_8 sessionEndUI
+    - // @input AssignableType_9 edgeArrowUI
+    - // @input AssignableType_10 setupPanelUI
+    - // @input AssignableType_11 tagWordPickerUI
+    - // @input AssignableType_12 speechInput
+    - // @input AssignableType_13 gazeDwell
+    - // @input AssignableType_14 targets
+    - // @input AssignableType_15 audio
+    - '// @input float petalsBeforeName = 2 {"hint":"Petals filled before the name card appears", "widget":"slider", "min":1, "max":6, "step":1}'
+    - '// @input float hintAiTimeoutSeconds = 3 {"hint":"How long the AI hint layer may take before the template/prewritten hint is used", "widget":"slider", "min":1, "max":10, "step":0.5}'
+    - '// @input float foundLabelBigSeconds = 3 {"hint":"Seconds the found word stays big before shrinking to a compact label", "widget":"slider", "min":1, "max":10, "step":0.5}'
+    - '// @input float sessionEndSeconds = 4 {"hint":"Seconds the session-complete card stays up", "widget":"slider", "min":2, "max":15, "step":0.5}'
+    - '// @input float edgeArrowDelaySeconds = 1.5 {"hint":"Seconds a target must be out of view before the edge arrow shows", "widget":"slider", "min":0, "max":5, "step":0.1}'
+    - '// @input float trayDistanceCm = 75 {"hint":"Distance from the eye to the near tray (action bar / help choices)", "widget":"slider", "min":65, "max":95, "step":1}'

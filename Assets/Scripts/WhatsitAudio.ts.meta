@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/1711e8a2-17c8-4330-b9fb-256092555651>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> c05e157a-a1f4-480d-8c99-bc4dbbaca6b0
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> c05e157a-a1f4-480d-8c99-bc4dbbaca6b0
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 4891f871-fcbf-4e37-babc-5b0da3bfee7e
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/4891f871-fcbf-4e37-babc-5b0da3bfee7e>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: a7244708-16d1-4ab5-bf97-13e1038f3b60
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    sfxVolume: false
+    wordVolume: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - sfxVolume: 0.500000
+      wordVolume: !<float> 1.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input float sfxVolume = 0.5 {"widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @input float wordVolume = 1 {"widget":"slider", "min":0, "max":1, "step":0.05}'

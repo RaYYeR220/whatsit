@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/f605f2f7-5966-4512-99cd-b11b49e4dd47>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 4cef1cf4-2a59-431e-a90a-90cc79e8be68
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 4cef1cf4-2a59-431e-a90a-90cc79e8be68
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 27af7f63-7c00-46ef-ac20-a8dc9da00b6b
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/27af7f63-7c00-46ef-ac20-a8dc9da00b6b>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 3805718d-02a1-4358-8414-8ee49f693cc3
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    accentColor: false
+    outlineOpacity: false
+    textColor: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - textColor: !<Vec4> {x: 0.953000, y: 0.918000, z: 0.847000, w: 1.000000}
+      accentColor: !<Vec4> {x: 0.725000, y: 0.804000, z: 0.698000, w: 1.000000}
+      outlineOpacity: 0.550000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input vec4 textColor = {0.953,0.918,0.847,1} {"widget":"color"}'
+    - '// @input vec4 accentColor = {0.725,0.804,0.698,1} {"widget":"color"}'
+    - '// @input float outlineOpacity = 0.55 {"widget":"slider", "min":0, "max":1, "step":0.05}'

@@ -1,20 +1,3 @@
-# Local / private
-node_modules/
-.env
-.env.*
-!.env.example
-*.log
-SHIP-STATE.md
-BRIEF.md
-plan-lens-prep.md
-*-internal/
-.remember/
-prototypes/
-mockups/
-scratch/
-.codex/
-.cursor/
-
 # Shipped by Lens Studio
 
 # The lines below are automatically generated and updated by Lens Studio.
@@ -34,6 +17,26 @@ Workspaces/**
 *.lock
 
 # Shipped by Lens Studio
+# Local / private
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+SHIP-STATE.md
+BRIEF.md
+plan-lens-prep.md
+*-internal/
+.remember/
+prototypes/
+mockups/
+scratch/
+.codex/
+.cursor/
+Plugins/
+tempAssetGen/
+.virtual-scene.json
+
 # BEGIN Lens Studio managed Agents-Docs block
 .mcp.json
 .cursor/mcp.json
@@ -43,3 +46,4 @@ Workspaces/**
 ls-live-instance.json
 ls-live-instance.json.tmp
 # END Lens Studio managed Agents-Docs block
+dev/null/

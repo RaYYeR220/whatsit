@@ -1,0 +1,48 @@
+- !<AssetImportMetadata/35ad4356-33e0-4e5f-8ad5-519a1829180a>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> c50ebb1a-b5db-4e3a-8071-691255031770
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> c50ebb1a-b5db-4e3a-8071-691255031770
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 56a2542a-2b7b-4c31-962c-3c452a1e98f8
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/56a2542a-2b7b-4c31-962c-3c452a1e98f8>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: e094f22d-8ea7-4d9c-b153-8c4a44ebc2e4
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    {}
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    -
+      {}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    []

@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/6ec513e0-016c-4574-a218-0ad7c1efe56a>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 019c00c3-27d7-4d78-b387-64e4a2d9ddb5
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 019c00c3-27d7-4d78-b387-64e4a2d9ddb5
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 50febebf-a69b-47d2-9f14-ffc9c4085d01
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/50febebf-a69b-47d2-9f14-ffc9c4085d01>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 2d2f1333-0004-49ce-8e3e-a90a999d64d4
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraObject: false
+    dwellEnabled: false
+    dwellSeconds: false
+    gazeConeDeg: false
+    rearmSeconds: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      dwellEnabled: true
+      dwellSeconds: !<float> 1.000000
+      gazeConeDeg: !<float> 3.000000
+      rearmSeconds: 0.600000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject cameraObject {"hint":"Camera Object (head pose)"}'
+    - // @input bool dwellEnabled = true
+    - '// @input float dwellSeconds = 1 {"widget":"slider", "min":0.5, "max":3, "step":0.1}'
+    - '// @input float gazeConeDeg = 3 {"widget":"slider", "min":1, "max":8, "step":0.5}'
+    - '// @input float rearmSeconds = 0.6 {"widget":"slider", "min":0.2, "max":2, "step":0.1}'

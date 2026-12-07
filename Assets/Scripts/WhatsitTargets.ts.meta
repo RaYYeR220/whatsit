@@ -1,0 +1,66 @@
+- !<AssetImportMetadata/87da1b60-8e3f-4dd3-811e-b87101104211>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 83a64da0-7f30-4e68-8354-81a1651c98a2
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 83a64da0-7f30-4e68-8354-81a1651c98a2
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 39a4cfa2-fe99-42c7-8634-535aaf605d55
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/39a4cfa2-fe99-42c7-8634-535aaf605d55>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 63652d9b-3492-4020-b19c-e8421269d822
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    dotsUI: false
+    kitchenRoot: false
+    todayWords: false
+    tomorrowSampleWords: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - kitchenRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      dotsUI: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      todayWords: !<string[]>
+        - kettle
+        - mug
+        - toaster
+        - spoon
+        - scissors
+      tomorrowSampleWords: !<string[]>
+        - teapot
+        - bowl
+        - toaster
+        - mug
+        - scissors
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject kitchenRoot {"hint":"KitchenStandIn root (stand-in objects are its direct children)"}'
+    - // @input AssignableType_1 dotsUI
+    - '// @input string[] todayWords = {"kettle","mug","toaster","spoon","scissors"}'
+    - '// @input string[] tomorrowSampleWords = {"teapot","bowl","toaster","mug","scissors"}'

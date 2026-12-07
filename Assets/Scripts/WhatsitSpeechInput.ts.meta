@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/e76fb380-92cb-4ccf-9e69-686a0ee52726>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> ee9858fa-09d3-4856-af40-5497020275e9
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> ee9858fa-09d3-4856-af40-5497020275e9
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> e44f2028-6a6d-4563-ad75-60b5f3374bad
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/e44f2028-6a6d-4563-ad75-60b5f3374bad>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 4bdb324a-5edd-4af7-adc5-306407396c25
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    asrInEditor: false
+    silenceMs: false
+    useAsrOnDevice: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - useAsrOnDevice: true
+      asrInEditor: false
+      silenceMs: !<float> 1800.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input bool useAsrOnDevice = true {"hint":"Use the platform AsrModule on device"}'
+    - '// @input bool asrInEditor {"hint":"Also run AsrModule inside the Lens Studio editor/preview"}'
+    - '// @input float silenceMs = 1800 {"hint":"Silence before a phrase is final (slow aphasic speech)", "widget":"slider", "min":500, "max":4000, "step":100}'
