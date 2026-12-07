@@ -2,6 +2,8 @@
 
 **Word-finding practice on the real objects in your home, for people with aphasia after a stroke. A Lens for SPECS.**
 
+**Demo video (2:45):** https://youtu.be/LZ-BuCylNzU · **Therapist page:** https://whatsit-therapist.vercel.app
+
 > After her stroke, Ana knows exactly what the thing on her counter is. She makes tea with it every morning. She just can't find the word. She calls it "the jug for heating water". It's a kettle.
 
 About one in three strokes leaves aphasia behind, and difficulty finding words is "essentially universal" in aphasia (ASHA). Speech therapy helps, but people get minutes of it a day. Words practised on flashcards and tablets also carry over less to real life than the ones practised directly.

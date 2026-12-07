@@ -1,5 +1,7 @@
 # Reviewing Whatsit in five minutes
 
+The video: https://youtu.be/LZ-BuCylNzU
+
 | Criterion | Where to look |
 |---|---|
 | **Design**: a complete, coherent product | The video (one uncut stretch in Lens Studio's preview), [`devpost/design-brief.md`](devpost/design-brief.md), and [`devpost/design-changes.md`](devpost/design-changes.md), which covers what the glasses' narrow view and one-handed users changed. It's a two-sided product: the Lens, plus the therapist's page at https://whatsit-therapist.vercel.app and an MCP server. |
