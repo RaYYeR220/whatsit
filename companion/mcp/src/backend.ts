@@ -5,6 +5,7 @@ export type AttemptKind =
   | "semantic"
   | "phonological"
   | "neologism"
+  | "unrelated"
   | "none"
   | "confirmed"
   | "skipped";

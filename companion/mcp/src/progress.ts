@@ -16,12 +16,13 @@ export const KIND_LABELS: Record<AttemptKind, string> = {
   semantic: "semantic error (a related word)",
   phonological: "phonological error (a similar-sounding word)",
   neologism: "neologism (a non-word)",
+  unrelated: "unrelated real word",
   none: "no response",
   skipped: "skipped",
 };
 
 const NAMED_KINDS: ReadonlySet<AttemptKind> = new Set(["correct", "confirmed"]);
-const MISS_KINDS: AttemptKind[] = ["semantic", "phonological", "neologism", "none"];
+const MISS_KINDS: AttemptKind[] = ["semantic", "phonological", "neologism", "unrelated", "none"];
 
 export function isNamed(attempt: Attempt): boolean {
   return NAMED_KINDS.has(attempt.kind);

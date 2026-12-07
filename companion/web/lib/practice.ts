@@ -6,6 +6,7 @@ export type AttemptKind =
   | "semantic"
   | "phonological"
   | "neologism"
+  | "unrelated"
   | "none"
   | "confirmed"
   | "skipped";
@@ -32,6 +33,7 @@ export const KIND_LABEL: Record<AttemptKind, string> = {
   semantic: "Semantic",
   phonological: "Phonological",
   neologism: "Neologism",
+  unrelated: "Other word",
   none: "No response",
   skipped: "Skipped",
 };
@@ -42,6 +44,7 @@ export const KIND_HINT: Record<AttemptKind, string> = {
   semantic: "A related word",
   phonological: "A similar-sounding word",
   neologism: "A non-word",
+  unrelated: "A real word that isn’t related",
   none: "No answer given",
   skipped: "Moved on to the next object",
 };
