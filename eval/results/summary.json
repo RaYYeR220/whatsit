@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:46:33.856Z",
+  "generated_at": "2026-12-07T10:04:12.347Z",
   "mode": "test",
   "config": {
     "seed": 1207,
@@ -144,7 +144,7 @@
       "name": "baseline_exact",
       "description": "Exact match after case/punctuation normalisation; anything else gets the own-words hint.",
       "available": true,
-      "generated_at": "2026-12-07T02:46:33.856Z",
+      "generated_at": "2026-12-07T10:04:12.347Z",
       "naming": {
         "n": 975,
         "cue_accuracy": {
@@ -200,7 +200,7 @@
       "name": "baseline_editdistance",
       "description": "Normalised Levenshtein: equal -> correct, ratio <= 0.5 -> phonological, else neologism (never semantic).",
       "available": true,
-      "generated_at": "2026-12-07T02:46:33.856Z",
+      "generated_at": "2026-12-07T10:04:12.347Z",
       "naming": {
         "n": 975,
         "cue_accuracy": {
@@ -256,7 +256,7 @@
       "name": "baseline_accept_all",
       "description": "Accepts every feature (the offline behaviour of the feature check).",
       "available": true,
-      "generated_at": "2026-12-07T02:46:33.856Z",
+      "generated_at": "2026-12-07T10:04:12.347Z",
       "naming": null,
       "features": {
         "n": 384,
@@ -296,18 +296,18 @@
       "available": true,
       "setup_detail": {
         "module": "Assets/Scripts/WhatsitClassifyAttempt.ts",
-        "sha256": "69d3c44c43dd6d07518e42fc8cdaefd74202c70102568912f55121ec63ccedc4"
+        "sha256": "7a89bc0dd8429f0ee5c95a0c2d774e91e9efc4bb8278a19f1aeea7c44b921b5a"
       },
-      "generated_at": "2026-12-07T02:46:33.856Z",
+      "generated_at": "2026-12-07T10:04:12.347Z",
       "naming": {
         "n": 975,
         "cue_accuracy": {
-          "k": 566,
+          "k": 568,
           "n": 975,
-          "value": 0.5805,
+          "value": 0.5826,
           "ci95": [
-            0.5493,
-            0.6111
+            0.5513,
+            0.6131
           ]
         },
         "cue_accuracy_mappd_errors_only": {
@@ -319,14 +319,14 @@
             0.4944
           ]
         },
-        "macro_f1_5class": 0.5451,
+        "macro_f1_5class": 0.613,
         "accuracy_5class": {
-          "k": 539,
+          "k": 567,
           "n": 975,
-          "value": 0.5528,
+          "value": 0.5815,
           "ci95": [
-            0.5215,
-            0.5838
+            0.5503,
+            0.6121
           ]
         },
         "false_praise": {
@@ -354,95 +354,95 @@
       "name": "ai",
       "description": "Gemini gemini-3.5-flash-lite (fallback gemini-3.5-flash-lite) with the shipped prompts; 3000 ms timeout; on failure falls back to lens_deterministic (naming) / accept (features).",
       "available": true,
-      "generated_at": "2026-12-07T02:44:45.402Z",
+      "generated_at": "2026-12-07T10:04:12.347Z",
       "partial": true,
       "coverage": {
         "naming": {
-          "evaluated": 368,
+          "evaluated": 501,
           "total": 975
         },
         "features": {
-          "evaluated": 21,
+          "evaluated": 384,
           "total": 384
         }
       },
       "naming": {
-        "n": 368,
+        "n": 501,
         "cue_accuracy": {
-          "k": 315,
-          "n": 368,
-          "value": 0.856,
+          "k": 425,
+          "n": 501,
+          "value": 0.8483,
           "ci95": [
-            0.8164,
-            0.8882
+            0.8142,
+            0.8771
           ]
         },
         "cue_accuracy_mappd_errors_only": {
-          "k": 227,
-          "n": 279,
-          "value": 0.8136,
+          "k": 307,
+          "n": 381,
+          "value": 0.8058,
           "ci95": [
-            0.7638,
-            0.8549
+            0.7631,
+            0.8424
           ]
         },
-        "macro_f1_5class": 0.8664,
+        "macro_f1_5class": 0.8571,
         "accuracy_5class": {
-          "k": 311,
-          "n": 368,
-          "value": 0.8451,
+          "k": 419,
+          "n": 501,
+          "value": 0.8363,
           "ci95": [
-            0.8046,
-            0.8785
+            0.8014,
+            0.8661
           ]
         },
         "false_praise": {
           "k": 1,
-          "n": 315,
-          "value": 0.0032,
+          "n": 424,
+          "value": 0.0024,
           "ci95": [
-            0.0006,
-            0.0178
+            0.0004,
+            0.0132
           ]
         },
         "missed_correct": {
           "k": 0,
-          "n": 53,
+          "n": 77,
           "value": 0,
           "ci95": [
             0,
-            0.0676
+            0.0475
           ]
         }
       },
       "features": {
-        "n": 21,
+        "n": 384,
         "accuracy": {
-          "k": 21,
-          "n": 21,
-          "value": 1,
+          "k": 373,
+          "n": 384,
+          "value": 0.9714,
           "ci95": [
-            0.8454,
-            1
+            0.9494,
+            0.9839
           ]
         },
-        "f1_accept": 1,
+        "f1_accept": 0.9722,
         "false_reject": {
           "k": 0,
-          "n": 12,
+          "n": 192,
           "value": 0,
           "ci95": [
             0,
-            0.2425
+            0.0196
           ]
         },
         "false_accept": {
-          "k": 0,
-          "n": 9,
-          "value": 0,
+          "k": 11,
+          "n": 192,
+          "value": 0.0573,
           "ci95": [
-            0,
-            0.2992
+            0.0323,
+            0.0997
           ]
         }
       }
@@ -450,12 +450,18 @@
   ],
   "ai_run": {
     "status": "partial",
-    "reason": "daily quota exhausted (GenerateRequestsPerDayPerProjectPerModel-FreeTier=500)",
-    "this_run": {
-      "status": "skipped",
-      "reason": "--skip-ai"
+    "reason": "cache-only re-score of earlier runs; daily quota exhausted (GenerateRequestsPerDayPerProjectPerModel-FreeTier=500)",
+    "unfinished": 474,
+    "finished": 885,
+    "naming_evaluated": 501,
+    "features_evaluated": 384,
+    "models_used": {
+      "primary": "gemini-3.5-flash-lite",
+      "fallback": "gemini-3.5-flash-lite",
+      "timeoutMs": 3000
     },
-    "reused_previous_results_from": "2026-12-07T02:44:45.402Z"
+    "substitute": true,
+    "calls_this_run": 0
   },
   "ai_models_used": {
     "primary": "gemini-3.5-flash-lite",
@@ -464,137 +470,137 @@
   },
   "ai_subset_comparison": {
     "note": "Every classifier scored on exactly the items the AI layer evaluated (the sets are shuffled, so this is a random subset).",
-    "naming_items": 368,
-    "features_items": 21,
+    "naming_items": 501,
+    "features_items": 384,
     "classifiers": [
       {
         "name": "baseline_exact",
         "naming": {
           "cue_accuracy": {
-            "k": 170,
-            "n": 368,
-            "value": 0.462,
+            "k": 231,
+            "n": 501,
+            "value": 0.4611,
             "ci95": [
-              0.4117,
-              0.513
+              0.4179,
+              0.5049
             ]
           },
           "cue_accuracy_mappd_errors_only": {
-            "k": 94,
-            "n": 279,
-            "value": 0.3369,
+            "k": 131,
+            "n": 381,
+            "value": 0.3438,
             "ci95": [
-              0.284,
-              0.3943
+              0.2979,
+              0.3929
             ]
           },
-          "macro_f1_5class": 0.2611,
+          "macro_f1_5class": 0.2613,
           "accuracy_5class": {
-            "k": 134,
-            "n": 368,
-            "value": 0.3641,
+            "k": 188,
+            "n": 501,
+            "value": 0.3752,
             "ci95": [
-              0.3166,
-              0.4145
+              0.334,
+              0.4184
             ]
           },
           "false_praise": {
             "k": 0,
-            "n": 315,
+            "n": 424,
             "value": 0,
             "ci95": [
               0,
-              0.012
+              0.009
             ]
           },
           "missed_correct": {
-            "k": 13,
-            "n": 53,
-            "value": 0.2453,
+            "k": 20,
+            "n": 77,
+            "value": 0.2597,
             "ci95": [
-              0.1493,
-              0.3757
+              0.1749,
+              0.3674
             ]
           },
           "by_code_cue_accuracy": {
             "S": {
               "k": 0,
-              "n": 50,
+              "n": 65,
               "value": 0,
               "ci95": [
                 0,
-                0.0714
+                0.0558
               ]
             },
             "M": {
               "k": 0,
-              "n": 47,
+              "n": 66,
               "value": 0,
               "ci95": [
                 0,
-                0.0756
+                0.055
               ]
             },
             "F": {
               "k": 0,
-              "n": 36,
+              "n": 54,
               "value": 0,
               "ci95": [
                 0,
-                0.0964
+                0.0664
               ]
             },
             "N": {
               "k": 0,
-              "n": 52,
+              "n": 65,
               "value": 0,
               "ci95": [
                 0,
-                0.0688
+                0.0558
               ]
             },
             "AN": {
-              "k": 48,
-              "n": 48,
+              "k": 65,
+              "n": 65,
               "value": 1,
               "ci95": [
-                0.9259,
+                0.9442,
                 1
               ]
             },
             "O": {
-              "k": 46,
-              "n": 46,
+              "k": 66,
+              "n": 66,
               "value": 1,
               "ci95": [
-                0.9229,
+                0.945,
                 1
               ]
             },
             "CORRECT": {
-              "k": 36,
-              "n": 36,
+              "k": 51,
+              "n": 51,
               "value": 1,
               "ci95": [
-                0.9036,
+                0.93,
                 1
               ]
             },
             "CORRECT_NOISY": {
-              "k": 4,
-              "n": 17,
-              "value": 0.2353,
+              "k": 6,
+              "n": 26,
+              "value": 0.2308,
               "ci95": [
-                0.0955,
-                0.4726
+                0.1103,
+                0.4205
               ]
             },
             "NONE": {
-              "k": 36,
-              "n": 36,
+              "k": 43,
+              "n": 43,
               "value": 1,
               "ci95": [
-                0.9036,
+                0.918,
                 1
               ]
             }
@@ -606,131 +612,131 @@
         "name": "baseline_editdistance",
         "naming": {
           "cue_accuracy": {
-            "k": 200,
-            "n": 368,
-            "value": 0.5435,
+            "k": 270,
+            "n": 501,
+            "value": 0.5389,
             "ci95": [
-              0.4924,
-              0.5937
+              0.4951,
+              0.5821
             ]
           },
           "cue_accuracy_mappd_errors_only": {
-            "k": 124,
-            "n": 279,
-            "value": 0.4444,
+            "k": 171,
+            "n": 381,
+            "value": 0.4488,
             "ci95": [
-              0.3873,
-              0.5031
+              0.3996,
+              0.499
             ]
           },
-          "macro_f1_5class": 0.3604,
+          "macro_f1_5class": 0.3592,
           "accuracy_5class": {
-            "k": 164,
-            "n": 368,
-            "value": 0.4457,
+            "k": 228,
+            "n": 501,
+            "value": 0.4551,
             "ci95": [
-              0.3957,
-              0.4967
+              0.412,
+              0.4989
             ]
           },
           "false_praise": {
             "k": 0,
-            "n": 315,
+            "n": 424,
             "value": 0,
             "ci95": [
               0,
-              0.012
+              0.009
             ]
           },
           "missed_correct": {
-            "k": 13,
-            "n": 53,
-            "value": 0.2453,
+            "k": 20,
+            "n": 77,
+            "value": 0.2597,
             "ci95": [
-              0.1493,
-              0.3757
+              0.1749,
+              0.3674
             ]
           },
           "by_code_cue_accuracy": {
             "S": {
               "k": 0,
-              "n": 50,
+              "n": 65,
               "value": 0,
               "ci95": [
                 0,
-                0.0714
+                0.0558
               ]
             },
             "M": {
               "k": 0,
-              "n": 47,
+              "n": 66,
               "value": 0,
               "ci95": [
                 0,
-                0.0756
+                0.055
               ]
             },
             "F": {
-              "k": 12,
-              "n": 36,
-              "value": 0.3333,
+              "k": 21,
+              "n": 54,
+              "value": 0.3889,
               "ci95": [
-                0.2021,
-                0.4967
+                0.2704,
+                0.5221
               ]
             },
             "N": {
-              "k": 19,
-              "n": 52,
-              "value": 0.3654,
+              "k": 21,
+              "n": 65,
+              "value": 0.3231,
               "ci95": [
-                0.248,
-                0.5013
+                0.222,
+                0.4439
               ]
             },
             "AN": {
-              "k": 48,
-              "n": 48,
+              "k": 65,
+              "n": 65,
               "value": 1,
               "ci95": [
-                0.9259,
+                0.9442,
                 1
               ]
             },
             "O": {
-              "k": 45,
-              "n": 46,
-              "value": 0.9783,
+              "k": 64,
+              "n": 66,
+              "value": 0.9697,
               "ci95": [
-                0.8866,
-                0.9962
+                0.8961,
+                0.9917
               ]
             },
             "CORRECT": {
-              "k": 36,
-              "n": 36,
+              "k": 51,
+              "n": 51,
               "value": 1,
               "ci95": [
-                0.9036,
+                0.93,
                 1
               ]
             },
             "CORRECT_NOISY": {
-              "k": 4,
-              "n": 17,
-              "value": 0.2353,
+              "k": 6,
+              "n": 26,
+              "value": 0.2308,
               "ci95": [
-                0.0955,
-                0.4726
+                0.1103,
+                0.4205
               ]
             },
             "NONE": {
-              "k": 36,
-              "n": 36,
-              "value": 1,
+              "k": 42,
+              "n": 43,
+              "value": 0.9767,
               "ci95": [
-                0.9036,
-                1
+                0.8794,
+                0.9959
               ]
             }
           }
@@ -742,30 +748,30 @@
         "naming": null,
         "features": {
           "accuracy": {
-            "k": 12,
-            "n": 21,
-            "value": 0.5714,
+            "k": 192,
+            "n": 384,
+            "value": 0.5,
             "ci95": [
-              0.3655,
-              0.7553
+              0.4502,
+              0.5498
             ]
           },
-          "f1_accept": 0.7273,
+          "f1_accept": 0.6667,
           "false_reject": {
             "k": 0,
-            "n": 12,
+            "n": 192,
             "value": 0,
             "ci95": [
               0,
-              0.2425
+              0.0196
             ]
           },
           "false_accept": {
-            "k": 9,
-            "n": 9,
+            "k": 192,
+            "n": 192,
             "value": 1,
             "ci95": [
-              0.7008,
+              0.9804,
               1
             ]
           }
@@ -775,131 +781,131 @@
         "name": "lens_deterministic",
         "naming": {
           "cue_accuracy": {
-            "k": 217,
-            "n": 368,
-            "value": 0.5897,
+            "k": 300,
+            "n": 501,
+            "value": 0.5988,
             "ci95": [
-              0.5387,
-              0.6388
+              0.5553,
+              0.6408
             ]
           },
           "cue_accuracy_mappd_errors_only": {
-            "k": 129,
-            "n": 279,
-            "value": 0.4624,
+            "k": 180,
+            "n": 381,
+            "value": 0.4724,
             "ci95": [
-              0.4048,
-              0.521
+              0.4228,
+              0.5226
             ]
           },
-          "macro_f1_5class": 0.5549,
+          "macro_f1_5class": 0.6255,
           "accuracy_5class": {
-            "k": 204,
-            "n": 368,
-            "value": 0.5543,
+            "k": 299,
+            "n": 501,
+            "value": 0.5968,
             "ci95": [
-              0.5033,
-              0.6043
+              0.5533,
+              0.6389
             ]
           },
           "false_praise": {
             "k": 0,
-            "n": 315,
+            "n": 424,
             "value": 0,
             "ci95": [
               0,
-              0.012
+              0.009
             ]
           },
           "missed_correct": {
             "k": 0,
-            "n": 53,
+            "n": 77,
             "value": 0,
             "ci95": [
               0,
-              0.0676
+              0.0475
             ]
           },
           "by_code_cue_accuracy": {
             "S": {
               "k": 2,
-              "n": 50,
-              "value": 0.04,
+              "n": 65,
+              "value": 0.0308,
               "ci95": [
-                0.011,
-                0.1346
+                0.0085,
+                0.1054
               ]
             },
             "M": {
               "k": 1,
-              "n": 47,
-              "value": 0.0213,
+              "n": 66,
+              "value": 0.0152,
               "ci95": [
-                0.0038,
-                0.1111
+                0.0027,
+                0.081
               ]
             },
             "F": {
-              "k": 9,
-              "n": 36,
-              "value": 0.25,
+              "k": 18,
+              "n": 54,
+              "value": 0.3333,
               "ci95": [
-                0.1375,
-                0.4107
+                0.2224,
+                0.4664
               ]
             },
             "N": {
-              "k": 24,
-              "n": 52,
+              "k": 30,
+              "n": 65,
               "value": 0.4615,
               "ci95": [
-                0.3334,
-                0.595
+                0.3459,
+                0.5815
               ]
             },
             "AN": {
-              "k": 48,
-              "n": 48,
+              "k": 65,
+              "n": 65,
               "value": 1,
               "ci95": [
-                0.9259,
+                0.9442,
                 1
               ]
             },
             "O": {
-              "k": 45,
-              "n": 46,
-              "value": 0.9783,
+              "k": 64,
+              "n": 66,
+              "value": 0.9697,
               "ci95": [
-                0.8866,
-                0.9962
+                0.8961,
+                0.9917
               ]
             },
             "CORRECT": {
-              "k": 36,
-              "n": 36,
+              "k": 51,
+              "n": 51,
               "value": 1,
               "ci95": [
-                0.9036,
+                0.93,
                 1
               ]
             },
             "CORRECT_NOISY": {
-              "k": 17,
-              "n": 17,
+              "k": 26,
+              "n": 26,
               "value": 1,
               "ci95": [
-                0.8157,
+                0.8713,
                 1
               ]
             },
             "NONE": {
-              "k": 35,
-              "n": 36,
-              "value": 0.9722,
+              "k": 43,
+              "n": 43,
+              "value": 1,
               "ci95": [
-                0.8583,
-                0.9951
+                0.918,
+                1
               ]
             }
           }
@@ -910,162 +916,162 @@
         "name": "ai",
         "naming": {
           "cue_accuracy": {
-            "k": 315,
-            "n": 368,
-            "value": 0.856,
+            "k": 425,
+            "n": 501,
+            "value": 0.8483,
             "ci95": [
-              0.8164,
-              0.8882
+              0.8142,
+              0.8771
             ]
           },
           "cue_accuracy_mappd_errors_only": {
-            "k": 227,
-            "n": 279,
-            "value": 0.8136,
+            "k": 307,
+            "n": 381,
+            "value": 0.8058,
             "ci95": [
-              0.7638,
-              0.8549
+              0.7631,
+              0.8424
             ]
           },
-          "macro_f1_5class": 0.8664,
+          "macro_f1_5class": 0.8571,
           "accuracy_5class": {
-            "k": 311,
-            "n": 368,
-            "value": 0.8451,
+            "k": 419,
+            "n": 501,
+            "value": 0.8363,
             "ci95": [
-              0.8046,
-              0.8785
+              0.8014,
+              0.8661
             ]
           },
           "false_praise": {
             "k": 1,
-            "n": 315,
-            "value": 0.0032,
+            "n": 424,
+            "value": 0.0024,
             "ci95": [
-              0.0006,
-              0.0178
+              0.0004,
+              0.0132
             ]
           },
           "missed_correct": {
             "k": 0,
-            "n": 53,
+            "n": 77,
             "value": 0,
             "ci95": [
               0,
-              0.0676
+              0.0475
             ]
           },
           "by_code_cue_accuracy": {
             "S": {
-              "k": 46,
-              "n": 50,
-              "value": 0.92,
+              "k": 58,
+              "n": 65,
+              "value": 0.8923,
               "ci95": [
-                0.8116,
-                0.9685
+                0.794,
+                0.9468
               ]
             },
             "M": {
-              "k": 33,
-              "n": 47,
-              "value": 0.7021,
+              "k": 44,
+              "n": 66,
+              "value": 0.6667,
               "ci95": [
-                0.5602,
-                0.8135
+                0.5466,
+                0.7684
               ]
             },
             "F": {
-              "k": 25,
-              "n": 36,
-              "value": 0.6944,
+              "k": 41,
+              "n": 54,
+              "value": 0.7593,
               "ci95": [
-                0.5314,
-                0.82
+                0.6305,
+                0.8536
               ]
             },
             "N": {
-              "k": 44,
-              "n": 52,
+              "k": 55,
+              "n": 65,
               "value": 0.8462,
               "ci95": [
-                0.7248,
-                0.9199
+                0.7394,
+                0.9142
               ]
             },
             "AN": {
-              "k": 43,
-              "n": 48,
-              "value": 0.8958,
+              "k": 57,
+              "n": 65,
+              "value": 0.8769,
               "ci95": [
-                0.7783,
-                0.9547
+                0.7755,
+                0.9363
               ]
             },
             "O": {
-              "k": 36,
-              "n": 46,
-              "value": 0.7826,
+              "k": 52,
+              "n": 66,
+              "value": 0.7879,
               "ci95": [
-                0.6443,
-                0.8774
+                0.6749,
+                0.8692
               ]
             },
             "CORRECT": {
-              "k": 36,
-              "n": 36,
+              "k": 51,
+              "n": 51,
               "value": 1,
               "ci95": [
-                0.9036,
+                0.93,
                 1
               ]
             },
             "CORRECT_NOISY": {
-              "k": 17,
-              "n": 17,
+              "k": 26,
+              "n": 26,
               "value": 1,
               "ci95": [
-                0.8157,
+                0.8713,
                 1
               ]
             },
             "NONE": {
-              "k": 35,
-              "n": 36,
-              "value": 0.9722,
+              "k": 41,
+              "n": 43,
+              "value": 0.9535,
               "ci95": [
-                0.8583,
-                0.9951
+                0.8454,
+                0.9872
               ]
             }
           }
         },
         "features": {
           "accuracy": {
-            "k": 21,
-            "n": 21,
-            "value": 1,
+            "k": 373,
+            "n": 384,
+            "value": 0.9714,
             "ci95": [
-              0.8454,
-              1
+              0.9494,
+              0.9839
             ]
           },
-          "f1_accept": 1,
+          "f1_accept": 0.9722,
           "false_reject": {
             "k": 0,
-            "n": 12,
+            "n": 192,
             "value": 0,
             "ci95": [
               0,
-              0.2425
+              0.0196
             ]
           },
           "false_accept": {
-            "k": 0,
-            "n": 9,
-            "value": 0,
+            "k": 11,
+            "n": 192,
+            "value": 0.0573,
             "ci95": [
-              0,
-              0.2992
+              0.0323,
+              0.0997
             ]
           }
         }
@@ -1078,12 +1084,12 @@
     "note": "ParAlg codes from the published supplement, scored by this harness. ParAlg reads the clinician's IPA transcription, not speech-to-text output.",
     "phonemic_only": {
       "ai_subset_cue_accuracy": {
-        "k": 225,
-        "n": 279,
-        "value": 0.8065,
+        "k": 305,
+        "n": 381,
+        "value": 0.8005,
         "ci95": [
-          0.7561,
-          0.8485
+          0.7575,
+          0.8376
         ]
       },
       "full_dataset_6way_agreement": {
@@ -1112,12 +1118,12 @@
     },
     "orthographic_lexical": {
       "ai_subset_cue_accuracy": {
-        "k": 239,
-        "n": 279,
-        "value": 0.8566,
+        "k": 325,
+        "n": 381,
+        "value": 0.853,
         "ci95": [
-          0.8107,
-          0.8929
+          0.8139,
+          0.885
         ]
       },
       "full_dataset_6way_agreement": {

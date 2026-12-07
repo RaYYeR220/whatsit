@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-07T02:44:45.402Z",
-  "reason": "daily quota exhausted (GenerateRequestsPerDayPerProjectPerModel-FreeTier=500)",
-  "unfinished": 970,
-  "finished": 389,
-  "naming_evaluated": 368,
-  "features_evaluated": 21,
+  "generated_at": "2026-12-07T10:04:12.347Z",
+  "reason": "cache-only re-score of earlier runs; daily quota exhausted (GenerateRequestsPerDayPerProjectPerModel-FreeTier=500)",
+  "unfinished": 474,
+  "finished": 885,
+  "naming_evaluated": 501,
+  "features_evaluated": 384,
   "models_used": {
     "primary": "gemini-3.5-flash-lite",
     "fallback": "gemini-3.5-flash-lite",
     "timeoutMs": 3000
   },
-  "calls_this_run": 8,
+  "calls_this_run": 0,
   "preflight": [
     {
       "tag": "preflight:gemini-2.5-flash-lite",
       "model": "gemini-2.5-flash-lite",
       "attempt": 1,
       "status": "http_error",
-      "latency_ms": 295,
+      "latency_ms": 279,
       "http": 404,
       "error": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to u"
     },
@@ -26,7 +26,7 @@
       "model": "gemini-2.5-flash",
       "attempt": 1,
       "status": "http_error",
-      "latency_ms": 85,
+      "latency_ms": 178,
       "http": 404,
       "error": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use th"
     }

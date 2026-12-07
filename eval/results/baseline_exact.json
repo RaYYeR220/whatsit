@@ -2,7 +2,7 @@
   "classifier": "baseline_exact",
   "description": "Exact match after case/punctuation normalisation; anything else gets the own-words hint.",
   "available": true,
-  "generated_at": "2026-12-07T02:46:33.856Z",
+  "generated_at": "2026-12-07T10:04:12.347Z",
   "dataset_sha256": {
     "naming": "4e2778eb900c73ba1fecd1768a8bd5c182a52b8a07dd610973eb88ae95099f9f",
     "features": "34cce17eebe9d46165132f33dcb1e73da6424081cf2b9b995f6dd8c0286d15fe"

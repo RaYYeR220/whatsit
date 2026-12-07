@@ -34,6 +34,7 @@ Useful flags (`npm run eval -- <flags>`):
 | `--pilot-only` | stop after the pilot and its estimate |
 | `--model <id>` / `--fallback-model <id>` | call substitute models instead of the shipped ones. Recorded as a substitute in the results and flagged in the report. A preflight records how the shipped models answered. |
 | `--rpm <n>` | client-side pacing, e.g. `--rpm 14` for a key limited to 15 requests/min |
+| `--cache-only` | re-score from the resume cache with zero model calls, e.g. after the Lens module changed (cached timeouts get their fallback label from the current Lens classifier) |
 | `--fresh` | ignore the resume cache (`results/ai_cache.jsonl`) and call the model for every item again |
 | `--max-calls <n>` | lower the call cap (the hard ceiling is 1,500 per run, pilot included) |
 | `--max-usd <x>` | abort after the pilot if the estimated cost is above `x` (default 1) |
@@ -47,7 +48,7 @@ npm run eval -- --model gemini-3.5-flash-lite --rpm 14
 
 The shipped models, `gemini-2.5-flash-lite` and its fallback `gemini-2.5-flash`, returned HTTP 404 ("no longer available to new users") for the evaluation API key, and the key is on the free tier (15 requests/min). `RESULTS.md` states this up front, with the preflight responses. On device the Lens calls Gemini through Snap's Remote Service Gateway, which may still serve the shipped models. Re-run without `--model` when you have a key that can call them.
 
-The free tier also caps this model at 500 requests per day. The current AI results are therefore **partial**; `RESULTS.md` shows the coverage and scores every classifier on the same evaluated subset. After the quota resets (midnight Pacific), re-run the same command: it resumes from `results/ai_cache.jsonl`, does the feature items first, and needs about two more daily windows to finish. A paid key finishes in one run; drop `--rpm` for that.
+The free tier also caps this model at 500 requests per day. The current AI results are therefore **partial**; `RESULTS.md` shows the coverage and scores every classifier on the same evaluated subset. After the quota resets (midnight Pacific), re-run the same command: it resumes from `results/ai_cache.jsonl`, does the feature items first, then naming. Repeat after each reset until `RESULTS.md` no longer says "partial". A paid key finishes in one run; drop `--rpm` for that.
 
 Run limits: 3 s client timeout per call (a timeout falls back to the deterministic layer and is never retried). At most one retry, only on HTTP 429/5xx: it backs off (server hint, max 60 s) and then retries on the fallback model. Concurrency ≤ 8. At most 1,500 calls per run. If a per-day quota runs out, the run stops, writes `results/ai_partial.json` and resumes from the cache next time. The same applies if the process dies: finished items are appended to `results/ai_cache.jsonl` as they complete. The cache key is the models, a hash of the prompt files, and the input. Cached timeouts keep their failure record, but their label is always recomputed with the current deterministic layer. The API key is sent in a request header, and is never written to disk or logs.
 

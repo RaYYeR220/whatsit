@@ -53,6 +53,8 @@ const FALLBACK_OVERRIDE = optStr("fallback-model");
 const RPM = opt("rpm", 0);
 /** Ignore the resume cache and call the model for every item again. */
 const FRESH = flag("fresh");
+/** Re-score from the resume cache only: zero model calls (e.g. after the Lens module changed). */
+const CACHE_ONLY = flag("cache-only");
 
 /** USD per 1M tokens (Google list prices for paid tier, text). Thinking tokens bill as output. */
 const PRICES: Record<string, { input: number; output: number }> = {
@@ -226,7 +228,7 @@ async function runAi(fallbackName: string, namingFallback: (x: NamingItem) => Pr
   const key = process.env.GEMINI_API_KEY ?? "";
   const newCalls: CallRecord[] = [];
   const callsByTag = new Map<string, CallRecord[]>();
-  const budget = new CallBudget(MAX_CALLS);
+  const budget = new CallBudget(CACHE_ONLY ? 0 : MAX_CALLS);
   const pacer = new Pacer(RPM > 0 ? RPM : null);
   const used = {
     primary: MODEL_OVERRIDE ?? MODELS.primary,
@@ -257,7 +259,11 @@ async function runAi(fallbackName: string, namingFallback: (x: NamingItem) => Pr
 
   // ---- when substituting, record (one call each) what the shipped models answer with this key
   const preflight: CallRecord[] = [];
-  if (substitute) {
+  const prevAi = existsSync(join(outDir, "ai.json")) ? (JSON.parse(readFileSync(join(outDir, "ai.json"), "utf8")) as { ai?: { shipped_model_preflight?: CallRecord[]; partial?: { reason?: string } | null } }) : null;
+  if (substitute && CACHE_ONLY) {
+    preflight.push(...(prevAi?.ai?.shipped_model_preflight ?? []));
+    log("Cache-only re-score: no model calls; shipped-model preflight carried over from the previous ai.json.");
+  } else if (substitute) {
     for (const model of [...new Set([MODELS.primary, MODELS.fallback])]) {
       const probe = new GeminiClient({ apiKey: key, primary: model, fallback: model, timeoutMs: used.timeoutMs, budget, pacer, onCall: (r) => preflight.push(r), adaptBody: adaptBodyForModel });
       await probe.generate(namingRequestBody("kettle", "kettle"), `preflight:${model}`);
@@ -349,7 +355,7 @@ async function runAi(fallbackName: string, namingFallback: (x: NamingItem) => Pr
   else if (configErrors.length >= Math.max(1, pCalls.length * 0.25)) abort = "pilot hit request/config errors (4xx) on >= 25% of calls";
   else if (pacer.dailyQuotaHit) abort = `daily quota exhausted during the pilot (${pacer.dailyQuotaHit})`;
   else if (estCost > MAX_USD) abort = `estimated cost $${estCost.toFixed(4)} exceeds --max-usd ${MAX_USD}`;
-  else if (newCalls.length + preflight.length + estCalls > MAX_CALLS) log(`  note: estimate exceeds the ${MAX_CALLS}-call cap; items beyond it stop and can be resumed`);
+  else if (newCalls.length + (CACHE_ONLY ? 0 : preflight.length) + estCalls > MAX_CALLS) log(`  note: estimate exceeds the ${MAX_CALLS}-call cap; items beyond it stop and can be resumed`);
 
   if (PILOT_ONLY || abort) {
     if (abort) log(`  ABORT: ${abort}`);
@@ -369,7 +375,11 @@ async function runAi(fallbackName: string, namingFallback: (x: NamingItem) => Pr
   const unfinished = naming.length - finN.length + features.length - finF.length;
   let partialInfo: Record<string, unknown> | null = null;
   if (unfinished > 0) {
-    const reason = pacer.dailyQuotaHit ? `daily quota exhausted (${pacer.dailyQuotaHit})` : `call cap of ${MAX_CALLS} reached`;
+    const reason = pacer.dailyQuotaHit
+      ? `daily quota exhausted (${pacer.dailyQuotaHit})`
+      : CACHE_ONLY
+        ? `cache-only re-score of earlier runs; ${(prevAi?.ai?.partial?.reason ?? "earlier run stopped early").replace(/^(cache-only re-score of earlier runs; )+/, "")}`
+        : `call cap of ${MAX_CALLS} reached`;
     log(`  PARTIAL: ${unfinished} items not evaluated (${reason}). Finished items are cached in ${cachePath.replace(here, "eval")}; re-run the same command to resume.`);
     partialInfo = { reason, unfinished, finished: finN.length + finF.length, naming_evaluated: finN.length, features_evaluated: finF.length };
     write("ai_partial.json", { generated_at: now, ...partialInfo, models_used: used, calls_this_run: newCalls.length, preflight });
@@ -399,7 +409,7 @@ async function runAi(fallbackName: string, namingFallback: (x: NamingItem) => Pr
     call_cap: MAX_CALLS,
     concurrency: CONCURRENCY,
     rpm_pacing: RPM > 0 ? RPM : null,
-    calls_this_run: newCalls.length + preflight.length,
+    calls_this_run: newCalls.length + (CACHE_ONLY ? 0 : preflight.length),
     items_from_cache: fromCache,
     wall_ms: { pilot: pilotWall, full: fullWall },
     pilot,
@@ -423,7 +433,7 @@ async function runAi(fallbackName: string, namingFallback: (x: NamingItem) => Pr
   log(`  calls ${stats.calls} (${newCalls.length} this run, ${fromCache} items from cache), timeouts ${stats.timeouts}, statuses ${JSON.stringify(stats.by_status)}, ~$${stats.cost_usd_estimate.toFixed(4)} at list price`);
   return {
     result: finish(ai, { available: true }, nPreds, fPreds, aiExtra, partialInfo ? { n: finN, f: finF } : undefined),
-    status: { status: partialInfo ? "partial" : "ran", ...(partialInfo ?? {}), models_used: used, substitute, calls_this_run: newCalls.length + preflight.length },
+    status: { status: partialInfo ? "partial" : "ran", ...(partialInfo ?? {}), models_used: used, substitute, calls_this_run: newCalls.length + (CACHE_ONLY ? 0 : preflight.length) },
   };
 }
 

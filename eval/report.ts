@@ -118,7 +118,7 @@ const namingRows: (string | number)[][] = [];
 for (const c of S.classifiers) {
   if (!c.naming) continue;
   const n = c.naming;
-  const cov = c.partial ? ` — partial, ${c.coverage.naming.evaluated}/${c.coverage.naming.total} items` : "";
+  const cov = c.partial && c.coverage.naming.evaluated < c.coverage.naming.total ? ` — partial, ${c.coverage.naming.evaluated}/${c.coverage.naming.total} items` : "";
   namingRows.push([`\`${displayName(c.name)}\`${cov}`, rate(n.cue_accuracy), rate(n.cue_accuracy_mappd_errors_only), f3(n.macro_f1_5class), rate(n.accuracy_5class), rateShort(n.false_praise), rateShort(n.missed_correct), n.n]);
 }
 if (ai?.model_only?.naming) {
@@ -199,7 +199,7 @@ const featRows: (string | number)[][] = [];
 for (const c of S.classifiers) {
   if (!c.features) continue;
   const f = R[c.name].features.metrics;
-  const fcov = c.partial ? ` — partial, ${c.coverage.features.evaluated}/${c.coverage.features.total} items` : "";
+  const fcov = c.partial && c.coverage.features.evaluated < c.coverage.features.total ? ` — partial, ${c.coverage.features.evaluated}/${c.coverage.features.total} items` : "";
   featRows.push([`\`${displayName(c.name)}\`${fcov}`, rate(f.accuracy), f3(f.f1_accept), pct(f.precision_accept), pct(f.recall_accept), rateShort(f.false_reject), rateShort(f.false_accept), f.n]);
 }
 if (ai?.model_only?.features) {

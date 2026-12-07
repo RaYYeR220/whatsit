@@ -4,9 +4,9 @@
   "available": true,
   "setup_detail": {
     "module": "Assets/Scripts/WhatsitClassifyAttempt.ts",
-    "sha256": "69d3c44c43dd6d07518e42fc8cdaefd74202c70102568912f55121ec63ccedc4"
+    "sha256": "7a89bc0dd8429f0ee5c95a0c2d774e91e9efc4bb8278a19f1aeea7c44b921b5a"
   },
-  "generated_at": "2026-12-07T02:46:33.856Z",
+  "generated_at": "2026-12-07T10:04:12.347Z",
   "dataset_sha256": {
     "naming": "4e2778eb900c73ba1fecd1768a8bd5c182a52b8a07dd610973eb88ae95099f9f",
     "features": "34cce17eebe9d46165132f33dcb1e73da6424081cf2b9b995f6dd8c0286d15fe"
@@ -15,12 +15,12 @@
     "metrics": {
       "n": 975,
       "cue_accuracy": {
-        "k": 566,
+        "k": 568,
         "n": 975,
-        "value": 0.5805,
+        "value": 0.5826,
         "ci95": [
-          0.5493,
-          0.6111
+          0.5513,
+          0.6131
         ]
       },
       "cue_accuracy_mappd_errors_only": {
@@ -33,15 +33,15 @@
         ]
       },
       "accuracy_5class": {
-        "k": 539,
+        "k": 567,
         "n": 975,
-        "value": 0.5528,
+        "value": 0.5815,
         "ci95": [
-          0.5215,
-          0.5838
+          0.5503,
+          0.6121
         ]
       },
-      "macro_f1_5class": 0.5451,
+      "macro_f1_5class": 0.613,
       "per_class_5class": {
         "correct": {
           "precision": 1,
@@ -58,25 +58,25 @@
           "predicted": 7
         },
         "phonological": {
-          "precision": 0.7863,
+          "precision": 0.8,
           "recall": 0.368,
-          "f1": 0.5014,
+          "f1": 0.5041,
           "support": 250,
-          "predicted": 117
+          "predicted": 115
         },
         "neologism": {
-          "precision": 0.3979,
-          "recall": 0.928,
-          "f1": 0.557,
+          "precision": 0.3958,
+          "recall": 0.988,
+          "f1": 0.5652,
           "support": 250,
-          "predicted": 583
+          "predicted": 624
         },
         "none": {
-          "precision": 0.521,
-          "recall": 0.8267,
-          "f1": 0.6392,
+          "precision": 0.9375,
+          "recall": 1,
+          "f1": 0.9677,
           "support": 75,
-          "predicted": 119
+          "predicted": 80
         }
       },
       "confusion_5class": {
@@ -106,29 +106,29 @@
             "correct": 0,
             "semantic": 4,
             "phonological": 23,
-            "neologism": 195,
-            "none": 28
+            "neologism": 223,
+            "none": 0
           },
           "phonological": {
             "correct": 0,
             "semantic": 1,
             "phonological": 92,
-            "neologism": 145,
-            "none": 12
+            "neologism": 154,
+            "none": 3
           },
           "neologism": {
             "correct": 0,
             "semantic": 2,
             "phonological": 0,
-            "neologism": 232,
-            "none": 16
+            "neologism": 247,
+            "none": 1
           },
           "none": {
             "correct": 0,
             "semantic": 0,
-            "phonological": 2,
-            "neologism": 11,
-            "none": 62
+            "phonological": 0,
+            "neologism": 0,
+            "none": 75
           }
         }
       },
@@ -167,8 +167,8 @@
           "own_words_hint": {
             "confirm": 0,
             "first_sound": 2,
-            "hear_word": 2,
-            "own_words_hint": 321
+            "hear_word": 0,
+            "own_words_hint": 323
           }
         }
       },
@@ -207,8 +207,8 @@
             "semantic": 2,
             "phonological": 2,
             "neologism": 103,
-            "unrelated": 0,
-            "none": 18
+            "unrelated": 18,
+            "none": 0
           }
         },
         "M": {
@@ -227,8 +227,8 @@
             "semantic": 2,
             "phonological": 21,
             "neologism": 92,
-            "unrelated": 0,
-            "none": 10
+            "unrelated": 10,
+            "none": 0
           }
         },
         "F": {
@@ -246,9 +246,9 @@
             "correct": 0,
             "semantic": 1,
             "phonological": 37,
-            "neologism": 75,
-            "unrelated": 0,
-            "none": 12
+            "neologism": 74,
+            "unrelated": 10,
+            "none": 3
           }
         },
         "N": {
@@ -306,9 +306,9 @@
             "correct": 0,
             "semantic": 2,
             "phonological": 0,
-            "neologism": 107,
-            "unrelated": 0,
-            "none": 16
+            "neologism": 106,
+            "unrelated": 16,
+            "none": 1
           }
         },
         "CORRECT": {
@@ -354,21 +354,21 @@
         "NONE": {
           "n": 75,
           "cue_accuracy": {
-            "k": 73,
+            "k": 75,
             "n": 75,
-            "value": 0.9733,
+            "value": 1,
             "ci95": [
-              0.9079,
-              0.9927
+              0.9513,
+              1
             ]
           },
           "predicted": {
             "correct": 0,
             "semantic": 0,
-            "phonological": 2,
-            "neologism": 11,
+            "phonological": 0,
+            "neologism": 0,
             "unrelated": 0,
-            "none": 62
+            "none": 75
           }
         }
       },
@@ -582,7 +582,7 @@
         "code": "NONE",
         "gold_label": "none",
         "gold_cue": "own_words_hint",
-        "pred_label": "neologism",
+        "pred_label": "none",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -637,7 +637,7 @@
         "code": "F",
         "gold_label": "phonological",
         "gold_cue": "hear_word",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -648,7 +648,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -802,7 +802,7 @@
         "code": "NONE",
         "gold_label": "none",
         "gold_cue": "own_words_hint",
-        "pred_label": "neologism",
+        "pred_label": "none",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -978,7 +978,7 @@
         "code": "M",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -989,7 +989,7 @@
         "code": "O",
         "gold_label": "unrelated",
         "gold_cue": "own_words_hint",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -1066,7 +1066,7 @@
         "code": "O",
         "gold_label": "unrelated",
         "gold_cue": "own_words_hint",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -1253,7 +1253,7 @@
         "code": "F",
         "gold_label": "phonological",
         "gold_cue": "hear_word",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -1319,7 +1319,7 @@
         "code": "NONE",
         "gold_label": "none",
         "gold_cue": "own_words_hint",
-        "pred_label": "neologism",
+        "pred_label": "none",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -1341,7 +1341,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -1473,7 +1473,7 @@
         "code": "O",
         "gold_label": "unrelated",
         "gold_cue": "own_words_hint",
-        "pred_label": "neologism",
+        "pred_label": "none",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -1539,7 +1539,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -1572,7 +1572,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -1902,7 +1902,7 @@
         "code": "F",
         "gold_label": "phonological",
         "gold_cue": "hear_word",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -1924,8 +1924,8 @@
         "code": "NONE",
         "gold_label": "none",
         "gold_cue": "own_words_hint",
-        "pred_label": "phonological",
-        "pred_cue": "hear_word",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
         "source": "rule"
       },
       {
@@ -2210,7 +2210,7 @@
         "code": "NONE",
         "gold_label": "none",
         "gold_cue": "own_words_hint",
-        "pred_label": "neologism",
+        "pred_label": "none",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -2573,7 +2573,7 @@
         "code": "NONE",
         "gold_label": "none",
         "gold_cue": "own_words_hint",
-        "pred_label": "neologism",
+        "pred_label": "none",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -2837,7 +2837,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -3068,7 +3068,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -3112,7 +3112,7 @@
         "code": "O",
         "gold_label": "unrelated",
         "gold_cue": "own_words_hint",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -3222,7 +3222,7 @@
         "code": "O",
         "gold_label": "unrelated",
         "gold_cue": "own_words_hint",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -3299,7 +3299,7 @@
         "code": "M",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -3332,7 +3332,7 @@
         "code": "NONE",
         "gold_label": "none",
         "gold_cue": "own_words_hint",
-        "pred_label": "neologism",
+        "pred_label": "none",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -3343,7 +3343,7 @@
         "code": "NONE",
         "gold_label": "none",
         "gold_cue": "own_words_hint",
-        "pred_label": "neologism",
+        "pred_label": "none",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -3684,7 +3684,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -4102,7 +4102,7 @@
         "code": "O",
         "gold_label": "unrelated",
         "gold_cue": "own_words_hint",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -4113,7 +4113,7 @@
         "code": "O",
         "gold_label": "unrelated",
         "gold_cue": "own_words_hint",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -4443,7 +4443,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -4454,7 +4454,7 @@
         "code": "M",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -4960,7 +4960,7 @@
         "code": "NONE",
         "gold_label": "none",
         "gold_cue": "own_words_hint",
-        "pred_label": "neologism",
+        "pred_label": "none",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -5015,8 +5015,8 @@
         "code": "NONE",
         "gold_label": "none",
         "gold_cue": "own_words_hint",
-        "pred_label": "phonological",
-        "pred_cue": "hear_word",
+        "pred_label": "none",
+        "pred_cue": "own_words_hint",
         "source": "rule"
       },
       {
@@ -5048,7 +5048,7 @@
         "code": "F",
         "gold_label": "phonological",
         "gold_cue": "hear_word",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -5411,7 +5411,7 @@
         "code": "O",
         "gold_label": "unrelated",
         "gold_cue": "own_words_hint",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -5455,7 +5455,7 @@
         "code": "M",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -5917,7 +5917,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -6049,7 +6049,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -6126,7 +6126,7 @@
         "code": "NONE",
         "gold_label": "none",
         "gold_cue": "own_words_hint",
-        "pred_label": "neologism",
+        "pred_label": "none",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -6522,7 +6522,7 @@
         "code": "M",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -6797,7 +6797,7 @@
         "code": "F",
         "gold_label": "phonological",
         "gold_cue": "hear_word",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -6819,7 +6819,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -6830,7 +6830,7 @@
         "code": "M",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -6852,7 +6852,7 @@
         "code": "F",
         "gold_label": "phonological",
         "gold_cue": "hear_word",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -6962,7 +6962,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -7281,7 +7281,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -7303,7 +7303,7 @@
         "code": "O",
         "gold_label": "unrelated",
         "gold_cue": "own_words_hint",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -7358,7 +7358,7 @@
         "code": "O",
         "gold_label": "unrelated",
         "gold_cue": "own_words_hint",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -7732,7 +7732,7 @@
         "code": "O",
         "gold_label": "unrelated",
         "gold_cue": "own_words_hint",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -7798,7 +7798,7 @@
         "code": "NONE",
         "gold_label": "none",
         "gold_cue": "own_words_hint",
-        "pred_label": "neologism",
+        "pred_label": "none",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -7908,7 +7908,7 @@
         "code": "M",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -8271,7 +8271,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -8436,7 +8436,7 @@
         "code": "F",
         "gold_label": "phonological",
         "gold_cue": "hear_word",
-        "pred_label": "neologism",
+        "pred_label": "none",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -8447,7 +8447,7 @@
         "code": "F",
         "gold_label": "phonological",
         "gold_cue": "hear_word",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -8502,7 +8502,7 @@
         "code": "O",
         "gold_label": "unrelated",
         "gold_cue": "own_words_hint",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -8634,7 +8634,7 @@
         "code": "O",
         "gold_label": "unrelated",
         "gold_cue": "own_words_hint",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -8656,7 +8656,7 @@
         "code": "O",
         "gold_label": "unrelated",
         "gold_cue": "own_words_hint",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -8810,7 +8810,7 @@
         "code": "F",
         "gold_label": "phonological",
         "gold_cue": "hear_word",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -8854,7 +8854,7 @@
         "code": "O",
         "gold_label": "unrelated",
         "gold_cue": "own_words_hint",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -9008,7 +9008,7 @@
         "code": "O",
         "gold_label": "unrelated",
         "gold_cue": "own_words_hint",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -9140,7 +9140,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -9195,7 +9195,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -9261,7 +9261,7 @@
         "code": "NONE",
         "gold_label": "none",
         "gold_cue": "own_words_hint",
-        "pred_label": "neologism",
+        "pred_label": "none",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -9470,7 +9470,7 @@
         "code": "F",
         "gold_label": "phonological",
         "gold_cue": "hear_word",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -9668,7 +9668,7 @@
         "code": "M",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -9723,7 +9723,7 @@
         "code": "F",
         "gold_label": "phonological",
         "gold_cue": "hear_word",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -9822,7 +9822,7 @@
         "code": "O",
         "gold_label": "unrelated",
         "gold_cue": "own_words_hint",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -9855,7 +9855,7 @@
         "code": "M",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -9932,7 +9932,7 @@
         "code": "M",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -10306,7 +10306,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
@@ -10383,7 +10383,7 @@
         "code": "S",
         "gold_label": "semantic",
         "gold_cue": "first_sound",
-        "pred_label": "none",
+        "pred_label": "unrelated",
         "pred_cue": "own_words_hint",
         "source": "rule"
       },
