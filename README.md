@@ -26,6 +26,10 @@ Whatsit moves the practice onto the real kettle, in the person's own kitchen, wi
 4. **Find it.** "Kettle". A soft chime, the word settles on the kettle and stays there, and the day's count goes up. Over the week, the kitchen fills with words found again.
 5. **The therapist sees it live.** Their page shows each attempt as it happens and what kind of miss it was: semantic, sound-alike, unrelated, or no response. They set tomorrow's words from the page, or by asking their AI assistant over MCP, and the dots move to the new objects while the Lens is running.
 
+![A hint built from her own words](docs/images/hint-own-words.jpg)
+
+![The therapist sends tomorrow's words and the dots move in the room](docs/images/therapist-live.jpg)
+
 ## Why glasses
 
 - **It shares your view.** The object you're looking at is the exercise.
